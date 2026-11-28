@@ -14491,5 +14491,1847 @@
       "updated_by": "florencia"
     },
     "hecho_por": "florencia"
+  },
+  {
+    "id": 669,
+    "created_at": "2026-11-28T11:25:32.17689+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 27,
+      "year": 2026,
+      "month": 10,
+      "valor": 101,
+      "row_key": "general_ing",
+      "updated_at": "2026-11-27T22:07:11.740851+00:00",
+      "updated_by": "florencia"
+    },
+    "despues": {
+      "day": 27,
+      "year": 2026,
+      "month": 10,
+      "valor": 111,
+      "row_key": "general_ing",
+      "updated_at": "2026-11-28T11:25:32.17689+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 670,
+    "created_at": "2026-11-28T11:25:43.669838+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 27,
+      "year": 2026,
+      "month": 10,
+      "valor": 27,
+      "row_key": "wa_ambulatorio_ing",
+      "updated_at": "2026-11-27T22:08:14.597399+00:00",
+      "updated_by": "florencia"
+    },
+    "despues": {
+      "day": 27,
+      "year": 2026,
+      "month": 10,
+      "valor": 31,
+      "row_key": "wa_ambulatorio_ing",
+      "updated_at": "2026-11-28T11:25:43.669838+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 671,
+    "created_at": "2026-11-28T11:25:49.826034+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 27,
+      "year": 2026,
+      "month": 10,
+      "valor": 4,
+      "row_key": "wa_programas_especiales_ing",
+      "updated_at": "2026-11-27T22:08:24.044007+00:00",
+      "updated_by": "florencia"
+    },
+    "despues": {
+      "day": 27,
+      "year": 2026,
+      "month": 10,
+      "valor": 5,
+      "row_key": "wa_programas_especiales_ing",
+      "updated_at": "2026-11-28T11:25:49.826034+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 672,
+    "created_at": "2026-11-28T11:27:48.222229+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 27,
+      "year": 2026,
+      "month": 10,
+      "valor": 100,
+      "row_key": "wa_internaciones_ing",
+      "updated_at": "2026-11-27T22:11:00.315921+00:00",
+      "updated_by": "florencia"
+    },
+    "despues": {
+      "day": 27,
+      "year": 2026,
+      "month": 10,
+      "valor": 104,
+      "row_key": "wa_internaciones_ing",
+      "updated_at": "2026-11-28T11:27:48.222229+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 673,
+    "created_at": "2026-11-28T11:32:05.228411+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 10,
+      "row_key": "wa_internaciones_ing",
+      "updated_at": "2026-11-28T11:32:05.228411+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 674,
+    "created_at": "2026-11-28T11:38:04.560229+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 27,
+      "year": 2026,
+      "month": 10,
+      "valor": 10,
+      "row_key": "prestadores_der",
+      "updated_at": "2026-11-28T11:38:04.560229+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 675,
+    "created_at": "2026-11-28T11:43:34.568431+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 27,
+      "year": 2026,
+      "month": 10,
+      "valor": 5,
+      "row_key": "wa_programas_especiales_ing",
+      "updated_at": "2026-11-28T11:25:49.826034+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 27,
+      "year": 2026,
+      "month": 10,
+      "valor": 6,
+      "row_key": "wa_programas_especiales_ing",
+      "updated_at": "2026-11-28T11:43:34.568431+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 676,
+    "created_at": "2026-11-28T11:47:06.468476+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 27,
+      "year": 2026,
+      "month": 10,
+      "valor": 10,
+      "row_key": "prestadores_der",
+      "updated_at": "2026-11-28T11:38:04.560229+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 27,
+      "year": 2026,
+      "month": 10,
+      "valor": 15,
+      "row_key": "prestadores_der",
+      "updated_at": "2026-11-28T11:47:06.468476+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 677,
+    "created_at": "2026-11-28T11:47:33.274345+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 27,
+      "year": 2026,
+      "month": 10,
+      "valor": 15,
+      "row_key": "prestadores_der",
+      "updated_at": "2026-11-28T11:47:06.468476+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 27,
+      "year": 2026,
+      "month": 10,
+      "valor": 20,
+      "row_key": "prestadores_der",
+      "updated_at": "2026-11-28T11:47:33.274345+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 678,
+    "created_at": "2026-11-28T11:53:18.265397+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 27,
+      "year": 2026,
+      "month": 10,
+      "valor": 6,
+      "row_key": "wa_programas_especiales_ing",
+      "updated_at": "2026-11-28T11:43:34.568431+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 27,
+      "year": 2026,
+      "month": 10,
+      "valor": 7,
+      "row_key": "wa_programas_especiales_ing",
+      "updated_at": "2026-11-28T11:53:18.265397+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 679,
+    "created_at": "2026-11-28T12:06:40.120783+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 27,
+      "year": 2026,
+      "month": 10,
+      "valor": 20,
+      "row_key": "prestadores_der",
+      "updated_at": "2026-11-28T11:47:33.274345+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 27,
+      "year": 2026,
+      "month": 10,
+      "valor": 0,
+      "row_key": "prestadores_der",
+      "updated_at": "2026-11-28T12:06:40.120783+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 680,
+    "created_at": "2026-11-28T12:06:42.862722+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 27,
+      "year": 2026,
+      "month": 10,
+      "valor": 68,
+      "row_key": "prestadores_ing",
+      "updated_at": "2026-11-27T22:07:43.498431+00:00",
+      "updated_by": "florencia"
+    },
+    "despues": {
+      "day": 27,
+      "year": 2026,
+      "month": 10,
+      "valor": 151,
+      "row_key": "prestadores_ing",
+      "updated_at": "2026-11-28T12:06:42.862722+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 681,
+    "created_at": "2026-11-28T12:06:45.585096+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 27,
+      "year": 2026,
+      "month": 10,
+      "valor": 151,
+      "row_key": "prestadores_ing",
+      "updated_at": "2026-11-28T12:06:42.862722+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 27,
+      "year": 2026,
+      "month": 10,
+      "valor": 171,
+      "row_key": "prestadores_ing",
+      "updated_at": "2026-11-28T12:06:45.585096+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 682,
+    "created_at": "2026-11-28T12:08:53.766638+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 10,
+      "row_key": "wa_internaciones_ing",
+      "updated_at": "2026-11-28T11:32:05.228411+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 11,
+      "row_key": "wa_internaciones_ing",
+      "updated_at": "2026-11-28T12:08:53.766638+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 683,
+    "created_at": "2026-11-28T12:14:41.359198+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 9,
+      "auxiliar": "Laperchia, Solana",
+      "categoria": "mails",
+      "updated_at": "2026-11-28T12:14:41.359198+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 684,
+    "created_at": "2026-11-28T12:21:03.165282+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 27,
+      "year": 2026,
+      "month": 10,
+      "valor": 48,
+      "row_key": "farmacia_ing",
+      "updated_at": "2026-11-27T22:07:25.47896+00:00",
+      "updated_by": "florencia"
+    },
+    "despues": {
+      "day": 27,
+      "year": 2026,
+      "month": 10,
+      "valor": 53,
+      "row_key": "farmacia_ing",
+      "updated_at": "2026-11-28T12:21:03.165282+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 685,
+    "created_at": "2026-11-28T12:26:32.827539+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 11,
+      "row_key": "wa_internaciones_ing",
+      "updated_at": "2026-11-28T12:08:53.766638+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 12,
+      "row_key": "wa_internaciones_ing",
+      "updated_at": "2026-11-28T12:26:32.827539+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 686,
+    "created_at": "2026-11-28T12:27:42.075932+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 3,
+      "auxiliar": "Romero, Priscila",
+      "categoria": "brigadas",
+      "updated_at": "2026-11-28T12:27:42.075932+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 687,
+    "created_at": "2026-11-28T12:32:39.542+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 12,
+      "row_key": "wa_internaciones_ing",
+      "updated_at": "2026-11-28T12:26:32.827539+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 13,
+      "row_key": "wa_internaciones_ing",
+      "updated_at": "2026-11-28T12:32:39.542+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 688,
+    "created_at": "2026-11-28T12:45:58.189613+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 13,
+      "row_key": "wa_internaciones_ing",
+      "updated_at": "2026-11-28T12:32:39.542+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 14,
+      "row_key": "wa_internaciones_ing",
+      "updated_at": "2026-11-28T12:45:58.189613+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 689,
+    "created_at": "2026-11-28T12:58:54.963103+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 1,
+      "row_key": "farmacia_ing",
+      "updated_at": "2026-11-28T12:58:54.963103+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 690,
+    "created_at": "2026-11-28T13:01:04.353877+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 27,
+      "year": 2026,
+      "month": 10,
+      "valor": 0,
+      "row_key": "prestadores_der",
+      "updated_at": "2026-11-28T12:06:40.120783+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 27,
+      "year": 2026,
+      "month": 10,
+      "valor": 82,
+      "row_key": "prestadores_der",
+      "updated_at": "2026-11-28T13:01:04.353877+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 691,
+    "created_at": "2026-11-28T13:01:24.53166+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 27,
+      "year": 2026,
+      "month": 10,
+      "valor": 7,
+      "row_key": "reintegros_der",
+      "updated_at": "2026-11-28T13:01:24.53166+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 692,
+    "created_at": "2026-11-28T13:02:08.621827+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 27,
+      "year": 2026,
+      "month": 10,
+      "valor": 1,
+      "row_key": "farmacia_der",
+      "updated_at": "2026-11-28T13:02:08.621827+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 693,
+    "created_at": "2026-11-28T13:02:55.684169+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 27,
+      "year": 2026,
+      "month": 10,
+      "valor": 38,
+      "row_key": "general_der",
+      "updated_at": "2026-11-28T13:02:55.684169+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 694,
+    "created_at": "2026-11-28T13:25:14.068529+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 14,
+      "row_key": "wa_internaciones_ing",
+      "updated_at": "2026-11-28T12:45:58.189613+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 15,
+      "row_key": "wa_internaciones_ing",
+      "updated_at": "2026-11-28T13:25:14.068529+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 695,
+    "created_at": "2026-11-28T13:31:15.688837+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 3,
+      "auxiliar": "Romero, Priscila",
+      "categoria": "brigadas",
+      "updated_at": "2026-11-28T12:27:42.075932+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 8,
+      "auxiliar": "Romero, Priscila",
+      "categoria": "brigadas",
+      "updated_at": "2026-11-28T13:31:15.688837+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 696,
+    "created_at": "2026-11-28T13:31:53.869566+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 10,
+      "auxiliar": "Martinez, Nahuel",
+      "categoria": "brigadas",
+      "updated_at": "2026-11-28T13:31:53.869566+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 697,
+    "created_at": "2026-11-28T13:32:47.643937+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 7,
+      "auxiliar": "Rodriguez, Florencia",
+      "categoria": "mails",
+      "updated_at": "2026-11-28T13:32:47.643937+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 698,
+    "created_at": "2026-11-28T13:38:39.102351+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 1,
+      "row_key": "farmacia_ing",
+      "updated_at": "2026-11-28T12:58:54.963103+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 2,
+      "row_key": "farmacia_ing",
+      "updated_at": "2026-11-28T13:38:39.102351+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 699,
+    "created_at": "2026-11-28T13:41:30.096251+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 15,
+      "row_key": "wa_internaciones_ing",
+      "updated_at": "2026-11-28T13:25:14.068529+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 16,
+      "row_key": "wa_internaciones_ing",
+      "updated_at": "2026-11-28T13:41:30.096251+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 700,
+    "created_at": "2026-11-28T13:45:18.44631+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 12,
+      "auxiliar": "Redigonda, Macarena",
+      "categoria": "brigadas",
+      "updated_at": "2026-11-28T13:45:18.44631+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 701,
+    "created_at": "2026-11-28T13:47:16.597232+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 7,
+      "auxiliar": "Schneider, Astrid",
+      "categoria": "brigadas",
+      "updated_at": "2026-11-28T13:47:16.597232+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 702,
+    "created_at": "2026-11-28T13:50:49.158533+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 15,
+      "auxiliar": "Sarina, Gaston",
+      "categoria": "carga",
+      "updated_at": "2026-11-28T13:50:49.158533+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 703,
+    "created_at": "2026-11-28T13:52:31.514344+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 6,
+      "auxiliar": "Barduca, Flavia",
+      "categoria": "brigadas",
+      "updated_at": "2026-11-28T13:52:31.514344+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 704,
+    "created_at": "2026-11-28T14:05:37.67813+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 6,
+      "auxiliar": "Muga, Florencia",
+      "categoria": "brigadas",
+      "updated_at": "2026-11-28T14:05:37.67813+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 705,
+    "created_at": "2026-11-28T14:07:15.585198+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 9,
+      "auxiliar": "Zini, Ayelen",
+      "categoria": "brigadas",
+      "updated_at": "2026-11-28T14:07:15.585198+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 706,
+    "created_at": "2026-11-28T14:08:33.484396+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 15,
+      "auxiliar": "Antonini, Tatiana",
+      "categoria": "apoyo",
+      "updated_at": "2026-11-28T14:08:33.484396+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 707,
+    "created_at": "2026-11-28T14:09:46.130782+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 9,
+      "auxiliar": "Laperchia, Solana",
+      "categoria": "mails",
+      "updated_at": "2026-11-28T12:14:41.359198+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 22,
+      "auxiliar": "Laperchia, Solana",
+      "categoria": "mails",
+      "updated_at": "2026-11-28T14:09:46.130782+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 708,
+    "created_at": "2026-11-28T14:12:03.647508+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 13,
+      "auxiliar": "Khoury, Maximiliano",
+      "categoria": "brigadas",
+      "updated_at": "2026-11-28T14:12:03.647508+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 709,
+    "created_at": "2026-11-28T14:13:11.12846+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 7,
+      "auxiliar": "Schneider, Astrid",
+      "categoria": "brigadas",
+      "updated_at": "2026-11-28T13:47:16.597232+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 9,
+      "auxiliar": "Schneider, Astrid",
+      "categoria": "brigadas",
+      "updated_at": "2026-11-28T14:13:11.12846+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 710,
+    "created_at": "2026-11-28T14:24:12.772054+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 16,
+      "row_key": "wa_internaciones_ing",
+      "updated_at": "2026-11-28T13:41:30.096251+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 17,
+      "row_key": "wa_internaciones_ing",
+      "updated_at": "2026-11-28T14:24:12.772054+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 711,
+    "created_at": "2026-11-28T14:25:03.755582+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 15,
+      "auxiliar": "Sarina, Gaston",
+      "categoria": "carga",
+      "updated_at": "2026-11-28T13:50:49.158533+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 17,
+      "auxiliar": "Sarina, Gaston",
+      "categoria": "carga",
+      "updated_at": "2026-11-28T14:25:03.755582+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 712,
+    "created_at": "2026-11-28T14:25:34.459504+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 8,
+      "auxiliar": "Romero, Priscila",
+      "categoria": "brigadas",
+      "updated_at": "2026-11-28T13:31:15.688837+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 15,
+      "auxiliar": "Romero, Priscila",
+      "categoria": "brigadas",
+      "updated_at": "2026-11-28T14:25:34.459504+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 713,
+    "created_at": "2026-11-28T14:27:08.47133+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 10,
+      "auxiliar": "Martinez, Nahuel",
+      "categoria": "brigadas",
+      "updated_at": "2026-11-28T13:31:53.869566+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 12,
+      "auxiliar": "Martinez, Nahuel",
+      "categoria": "brigadas",
+      "updated_at": "2026-11-28T14:27:08.47133+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 714,
+    "created_at": "2026-11-28T14:27:52.963109+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 7,
+      "auxiliar": "Rodriguez, Florencia",
+      "categoria": "mails",
+      "updated_at": "2026-11-28T13:32:47.643937+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 8,
+      "auxiliar": "Rodriguez, Florencia",
+      "categoria": "mails",
+      "updated_at": "2026-11-28T14:27:52.963109+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 715,
+    "created_at": "2026-11-28T14:28:26.544624+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 6,
+      "auxiliar": "Barduca, Flavia",
+      "categoria": "brigadas",
+      "updated_at": "2026-11-28T13:52:31.514344+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 0,
+      "auxiliar": "Barduca, Flavia",
+      "categoria": "brigadas",
+      "updated_at": "2026-11-28T14:28:26.544624+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 716,
+    "created_at": "2026-11-28T14:28:30.55363+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 6,
+      "auxiliar": "Schmidt, Flavia",
+      "categoria": "brigadas",
+      "updated_at": "2026-11-28T14:28:30.55363+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 717,
+    "created_at": "2026-11-28T14:28:33.287118+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 6,
+      "auxiliar": "Schmidt, Flavia",
+      "categoria": "brigadas",
+      "updated_at": "2026-11-28T14:28:30.55363+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 9,
+      "auxiliar": "Schmidt, Flavia",
+      "categoria": "brigadas",
+      "updated_at": "2026-11-28T14:28:33.287118+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 718,
+    "created_at": "2026-11-28T14:28:59.595276+00:00",
+    "tabla": "aux_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 8,
+      "auxiliar": "Zappacosta, Antonela",
+      "categoria": "linea7075",
+      "updated_at": "2026-11-28T14:28:59.595276+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 719,
+    "created_at": "2026-11-28T14:29:28.220741+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 9,
+      "auxiliar": "Zini, Ayelen",
+      "categoria": "brigadas",
+      "updated_at": "2026-11-28T14:07:15.585198+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 10,
+      "auxiliar": "Zini, Ayelen",
+      "categoria": "brigadas",
+      "updated_at": "2026-11-28T14:29:28.220741+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 720,
+    "created_at": "2026-11-28T14:30:02.297767+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 13,
+      "auxiliar": "Khoury, Maximiliano",
+      "categoria": "brigadas",
+      "updated_at": "2026-11-28T14:12:03.647508+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 15,
+      "auxiliar": "Khoury, Maximiliano",
+      "categoria": "brigadas",
+      "updated_at": "2026-11-28T14:30:02.297767+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 721,
+    "created_at": "2026-11-28T14:30:21.266415+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 22,
+      "auxiliar": "Laperchia, Solana",
+      "categoria": "mails",
+      "updated_at": "2026-11-28T14:09:46.130782+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 25,
+      "auxiliar": "Laperchia, Solana",
+      "categoria": "mails",
+      "updated_at": "2026-11-28T14:30:21.266415+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 722,
+    "created_at": "2026-11-28T14:30:45.306131+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 9,
+      "auxiliar": "Schneider, Astrid",
+      "categoria": "brigadas",
+      "updated_at": "2026-11-28T14:13:11.12846+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 10,
+      "auxiliar": "Schneider, Astrid",
+      "categoria": "brigadas",
+      "updated_at": "2026-11-28T14:30:45.306131+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 723,
+    "created_at": "2026-11-28T14:33:41.252375+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 12,
+      "row_key": "general_ing",
+      "updated_at": "2026-11-28T14:33:41.252375+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 724,
+    "created_at": "2026-11-28T14:37:16.376744+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 27,
+      "year": 2026,
+      "month": 10,
+      "valor": 10,
+      "row_key": "reintegros_ing",
+      "updated_at": "2026-11-27T18:00:08.268637+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 27,
+      "year": 2026,
+      "month": 10,
+      "valor": 13,
+      "row_key": "reintegros_ing",
+      "updated_at": "2026-11-28T14:37:16.376744+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 725,
+    "created_at": "2026-11-28T14:37:19.546211+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 1,
+      "row_key": "reintegros_ing",
+      "updated_at": "2026-11-28T14:37:19.546211+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 726,
+    "created_at": "2026-11-28T14:39:01.725834+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "INSERT",
+    "antes": null,
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 5,
+      "row_key": "prestadores_ing",
+      "updated_at": "2026-11-28T14:39:01.725834+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 727,
+    "created_at": "2026-11-28T14:42:20.963946+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 17,
+      "row_key": "wa_internaciones_ing",
+      "updated_at": "2026-11-28T14:24:12.772054+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 18,
+      "row_key": "wa_internaciones_ing",
+      "updated_at": "2026-11-28T14:42:20.963946+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 728,
+    "created_at": "2026-11-28T14:42:52.480264+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 27,
+      "year": 2026,
+      "month": 10,
+      "valor": 19,
+      "auxiliar": "Zappacosta, Antonela",
+      "categoria": "linea7075",
+      "updated_at": "2026-11-27T21:51:33.503814+00:00",
+      "updated_by": "florencia"
+    },
+    "despues": {
+      "day": 27,
+      "year": 2026,
+      "month": 10,
+      "valor": 20,
+      "auxiliar": "Zappacosta, Antonela",
+      "categoria": "linea7075",
+      "updated_at": "2026-11-28T14:42:52.480264+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 729,
+    "created_at": "2026-11-28T14:43:50.128787+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 17,
+      "auxiliar": "Sarina, Gaston",
+      "categoria": "carga",
+      "updated_at": "2026-11-28T14:25:03.755582+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 18,
+      "auxiliar": "Sarina, Gaston",
+      "categoria": "carga",
+      "updated_at": "2026-11-28T14:43:50.128787+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 730,
+    "created_at": "2026-11-28T14:48:10.856286+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 8,
+      "auxiliar": "Rodriguez, Florencia",
+      "categoria": "mails",
+      "updated_at": "2026-11-28T14:27:52.963109+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 9,
+      "auxiliar": "Rodriguez, Florencia",
+      "categoria": "mails",
+      "updated_at": "2026-11-28T14:48:10.856286+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 731,
+    "created_at": "2026-11-28T14:48:30.934082+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 9,
+      "auxiliar": "Schmidt, Flavia",
+      "categoria": "brigadas",
+      "updated_at": "2026-11-28T14:28:33.287118+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 10,
+      "auxiliar": "Schmidt, Flavia",
+      "categoria": "brigadas",
+      "updated_at": "2026-11-28T14:48:30.934082+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 732,
+    "created_at": "2026-11-28T14:49:03.037625+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 15,
+      "auxiliar": "Antonini, Tatiana",
+      "categoria": "apoyo",
+      "updated_at": "2026-11-28T14:08:33.484396+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 18,
+      "auxiliar": "Antonini, Tatiana",
+      "categoria": "apoyo",
+      "updated_at": "2026-11-28T14:49:03.037625+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 733,
+    "created_at": "2026-11-28T14:49:59.970938+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 15,
+      "auxiliar": "Khoury, Maximiliano",
+      "categoria": "brigadas",
+      "updated_at": "2026-11-28T14:30:02.297767+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 17,
+      "auxiliar": "Khoury, Maximiliano",
+      "categoria": "brigadas",
+      "updated_at": "2026-11-28T14:49:59.970938+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 734,
+    "created_at": "2026-11-28T14:50:23.275445+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 25,
+      "auxiliar": "Laperchia, Solana",
+      "categoria": "mails",
+      "updated_at": "2026-11-28T14:30:21.266415+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 27,
+      "auxiliar": "Laperchia, Solana",
+      "categoria": "mails",
+      "updated_at": "2026-11-28T14:50:23.275445+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 735,
+    "created_at": "2026-11-28T14:51:07.568785+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 10,
+      "auxiliar": "Schneider, Astrid",
+      "categoria": "brigadas",
+      "updated_at": "2026-11-28T14:30:45.306131+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 11,
+      "auxiliar": "Schneider, Astrid",
+      "categoria": "brigadas",
+      "updated_at": "2026-11-28T14:51:07.568785+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 736,
+    "created_at": "2026-11-28T14:52:24.095011+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 15,
+      "auxiliar": "Romero, Priscila",
+      "categoria": "brigadas",
+      "updated_at": "2026-11-28T14:25:34.459504+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 18,
+      "auxiliar": "Romero, Priscila",
+      "categoria": "brigadas",
+      "updated_at": "2026-11-28T14:52:24.095011+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 737,
+    "created_at": "2026-11-28T14:53:07.304881+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 12,
+      "auxiliar": "Martinez, Nahuel",
+      "categoria": "brigadas",
+      "updated_at": "2026-11-28T14:27:08.47133+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 15,
+      "auxiliar": "Martinez, Nahuel",
+      "categoria": "brigadas",
+      "updated_at": "2026-11-28T14:53:07.304881+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 738,
+    "created_at": "2026-11-28T14:54:07.449851+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 18,
+      "auxiliar": "Antonini, Tatiana",
+      "categoria": "apoyo",
+      "updated_at": "2026-11-28T14:49:03.037625+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 19,
+      "auxiliar": "Antonini, Tatiana",
+      "categoria": "apoyo",
+      "updated_at": "2026-11-28T14:54:07.449851+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 739,
+    "created_at": "2026-11-28T14:56:38.568861+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 6,
+      "auxiliar": "Muga, Florencia",
+      "categoria": "brigadas",
+      "updated_at": "2026-11-28T14:05:37.67813+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 9,
+      "auxiliar": "Muga, Florencia",
+      "categoria": "brigadas",
+      "updated_at": "2026-11-28T14:56:38.568861+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 740,
+    "created_at": "2026-11-28T14:57:47.034508+00:00",
+    "tabla": "campanas_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 2,
+      "row_key": "farmacia_ing",
+      "updated_at": "2026-11-28T13:38:39.102351+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 3,
+      "row_key": "farmacia_ing",
+      "updated_at": "2026-11-28T14:57:47.034508+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 741,
+    "created_at": "2026-11-28T14:58:34.927037+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 12,
+      "auxiliar": "Redigonda, Macarena",
+      "categoria": "brigadas",
+      "updated_at": "2026-11-28T13:45:18.44631+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 47,
+      "auxiliar": "Redigonda, Macarena",
+      "categoria": "brigadas",
+      "updated_at": "2026-11-28T14:58:34.927037+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 742,
+    "created_at": "2026-11-28T14:59:06.594077+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 18,
+      "auxiliar": "Sarina, Gaston",
+      "categoria": "carga",
+      "updated_at": "2026-11-28T14:43:50.128787+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 21,
+      "auxiliar": "Sarina, Gaston",
+      "categoria": "carga",
+      "updated_at": "2026-11-28T14:59:06.594077+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 743,
+    "created_at": "2026-11-28T15:00:56.991395+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 9,
+      "auxiliar": "Muga, Florencia",
+      "categoria": "brigadas",
+      "updated_at": "2026-11-28T14:56:38.568861+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 10,
+      "auxiliar": "Muga, Florencia",
+      "categoria": "brigadas",
+      "updated_at": "2026-11-28T15:00:56.991395+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 744,
+    "created_at": "2026-11-28T15:01:46.057229+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 8,
+      "auxiliar": "Zappacosta, Antonela",
+      "categoria": "linea7075",
+      "updated_at": "2026-11-28T14:28:59.595276+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 9,
+      "auxiliar": "Zappacosta, Antonela",
+      "categoria": "linea7075",
+      "updated_at": "2026-11-28T15:01:46.057229+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 745,
+    "created_at": "2026-11-28T15:02:04.027202+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 18,
+      "auxiliar": "Romero, Priscila",
+      "categoria": "brigadas",
+      "updated_at": "2026-11-28T14:52:24.095011+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 19,
+      "auxiliar": "Romero, Priscila",
+      "categoria": "brigadas",
+      "updated_at": "2026-11-28T15:02:04.027202+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
+  },
+  {
+    "id": 746,
+    "created_at": "2026-11-28T15:03:12.280358+00:00",
+    "tabla": "aux_diario",
+    "operacion": "UPDATE",
+    "antes": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 9,
+      "auxiliar": "Rodriguez, Florencia",
+      "categoria": "mails",
+      "updated_at": "2026-11-28T14:48:10.856286+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "despues": {
+      "day": 28,
+      "year": 2026,
+      "month": 10,
+      "valor": 11,
+      "auxiliar": "Rodriguez, Florencia",
+      "categoria": "mails",
+      "updated_at": "2026-11-28T15:03:12.280358+00:00",
+      "updated_by": "Andrea Ortiz"
+    },
+    "hecho_por": "Andrea Ortiz"
   }
 ]

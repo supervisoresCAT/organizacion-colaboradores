@@ -34606,5 +34606,473 @@
     "resumen": "florencia cambió de 49 a 50 (+1) para Faccioli, Sofia en Equipo de Apoyo (día 27 de Noviembre)",
     "updated_by": "florencia",
     "created_at": "2026-11-27T22:13:42.716872+00:00"
+  },
+  {
+    "id": 5840,
+    "resumen": "Andrea Ortiz cambió de 101 a 111 (+10) en General › Ingresos del día (día 27 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T11:25:32.419992+00:00"
+  },
+  {
+    "id": 5841,
+    "resumen": "Andrea Ortiz cambió de 27 a 31 (+4) en Ambulatorio › Ingresos del día (día 27 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T11:25:43.862317+00:00"
+  },
+  {
+    "id": 5842,
+    "resumen": "Andrea Ortiz cambió de 4 a 5 (+1) en Programas Especiales › Ingresos del día (día 27 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T11:25:50.026535+00:00"
+  },
+  {
+    "id": 5843,
+    "resumen": "Andrea Ortiz cambió de 100 a 104 (+4) en Internaciones › Ingresos del día (día 27 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T11:27:48.432558+00:00"
+  },
+  {
+    "id": 5844,
+    "resumen": "Andrea Ortiz cargó 10 en Internaciones › Ingresos del día (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T11:32:05.44694+00:00"
+  },
+  {
+    "id": 5845,
+    "resumen": "Andrea Ortiz cargó 10 en Prestadores › Derivaciones del día (día 27 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T11:38:04.77766+00:00"
+  },
+  {
+    "id": 5846,
+    "resumen": "Andrea Ortiz cambió de 5 a 6 (+1) en Programas Especiales › Ingresos del día (día 27 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T11:43:34.800007+00:00"
+  },
+  {
+    "id": 5847,
+    "resumen": "Andrea Ortiz cambió de 10 a 15 (+5) en Prestadores › Derivaciones del día (día 27 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T11:47:06.706607+00:00"
+  },
+  {
+    "id": 5848,
+    "resumen": "Andrea Ortiz cambió de 15 a 20 (+5) en Prestadores › Derivaciones del día (día 27 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T11:47:33.488047+00:00"
+  },
+  {
+    "id": 5849,
+    "resumen": "Andrea Ortiz cambió de 6 a 7 (+1) en Programas Especiales › Ingresos del día (día 27 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T11:53:18.488638+00:00"
+  },
+  {
+    "id": 5850,
+    "resumen": "Andrea Ortiz borró 20 en Prestadores › Derivaciones del día (día 27 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T12:06:40.372204+00:00"
+  },
+  {
+    "id": 5851,
+    "resumen": "Andrea Ortiz cambió de 68 a 151 (+83) en Prestadores › Ingresos del día (día 27 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T12:06:43.05805+00:00"
+  },
+  {
+    "id": 5852,
+    "resumen": "Andrea Ortiz cambió de 151 a 171 (+20) en Prestadores › Ingresos del día (día 27 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T12:06:45.806353+00:00"
+  },
+  {
+    "id": 5853,
+    "resumen": "Andrea Ortiz cambió de 10 a 11 (+1) en Internaciones › Ingresos del día (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T12:08:54.023077+00:00"
+  },
+  {
+    "id": 5854,
+    "resumen": "Andrea Ortiz cargó 9 para Laperchia, Solana en Mails Gestionados (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T12:14:41.591749+00:00"
+  },
+  {
+    "id": 5855,
+    "resumen": "Andrea Ortiz cambió de 48 a 53 (+5) en Farmacia › Ingresos del día (día 27 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T12:21:03.411569+00:00"
+  },
+  {
+    "id": 5856,
+    "resumen": "Andrea Ortiz cambió de 11 a 12 (+1) en Internaciones › Ingresos del día (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T12:26:33.057475+00:00"
+  },
+  {
+    "id": 5857,
+    "resumen": "Andrea Ortiz cargó 3 para Romero, Priscila en Soporte Eventual (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T12:27:42.273108+00:00"
+  },
+  {
+    "id": 5858,
+    "resumen": "Andrea Ortiz cambió de 12 a 13 (+1) en Internaciones › Ingresos del día (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T12:32:39.775344+00:00"
+  },
+  {
+    "id": 5859,
+    "resumen": "Andrea Ortiz cambió de 13 a 14 (+1) en Internaciones › Ingresos del día (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T12:45:58.454156+00:00"
+  },
+  {
+    "id": 5860,
+    "resumen": "Andrea Ortiz cargó 1 en Farmacia › Ingresos del día (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T12:58:55.200564+00:00"
+  },
+  {
+    "id": 5861,
+    "resumen": "Andrea Ortiz cargó 82 en Prestadores › Derivaciones del día (día 27 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T13:01:04.568161+00:00"
+  },
+  {
+    "id": 5862,
+    "resumen": "Andrea Ortiz cargó 7 en Reintegros › Derivaciones del día (día 27 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T13:01:24.743137+00:00"
+  },
+  {
+    "id": 5863,
+    "resumen": "Andrea Ortiz cargó 1 en Farmacia › Derivaciones del día (día 27 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T13:02:08.862349+00:00"
+  },
+  {
+    "id": 5864,
+    "resumen": "Andrea Ortiz cargó 38 en General › Derivaciones del día (día 27 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T13:02:55.906738+00:00"
+  },
+  {
+    "id": 5865,
+    "resumen": "Andrea Ortiz cambió de 14 a 15 (+1) en Internaciones › Ingresos del día (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T13:25:14.331721+00:00"
+  },
+  {
+    "id": 5866,
+    "resumen": "Andrea Ortiz cambió de 3 a 8 (+5) para Romero, Priscila en Soporte Eventual (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T13:31:15.888768+00:00"
+  },
+  {
+    "id": 5867,
+    "resumen": "Andrea Ortiz cargó 10 para Martinez, Nahuel en Soporte Eventual (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T13:31:54.060496+00:00"
+  },
+  {
+    "id": 5868,
+    "resumen": "Andrea Ortiz cargó 7 para Rodriguez, Florencia en Mails Gestionados (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T13:32:47.854622+00:00"
+  },
+  {
+    "id": 5869,
+    "resumen": "Andrea Ortiz cambió de 1 a 2 (+1) en Farmacia › Ingresos del día (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T13:38:39.35243+00:00"
+  },
+  {
+    "id": 5870,
+    "resumen": "Andrea Ortiz cambió de 15 a 16 (+1) en Internaciones › Ingresos del día (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T13:41:30.311639+00:00"
+  },
+  {
+    "id": 5871,
+    "resumen": "Andrea Ortiz cargó 12 para Redigonda, Macarena en Soporte Eventual (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T13:45:18.665585+00:00"
+  },
+  {
+    "id": 5872,
+    "resumen": "Andrea Ortiz cargó 7 para Schneider, Astrid en Soporte Eventual (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T13:47:16.826597+00:00"
+  },
+  {
+    "id": 5873,
+    "resumen": "Andrea Ortiz cargó 15 para Sarina, Gaston en Carga de Solicitudes (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T13:50:49.375554+00:00"
+  },
+  {
+    "id": 5874,
+    "resumen": "Andrea Ortiz cargó 6 para Barduca, Flavia en Soporte Eventual (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T13:52:31.738233+00:00"
+  },
+  {
+    "id": 5875,
+    "resumen": "Andrea Ortiz cargó 6 para Muga, Florencia en Soporte Eventual (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T14:05:37.930308+00:00"
+  },
+  {
+    "id": 5876,
+    "resumen": "Andrea Ortiz cargó 9 para Zini, Ayelen en Soporte Eventual (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T14:07:15.794521+00:00"
+  },
+  {
+    "id": 5877,
+    "resumen": "Andrea Ortiz cargó 15 para Antonini, Tatiana en Equipo de Apoyo (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T14:08:33.710406+00:00"
+  },
+  {
+    "id": 5878,
+    "resumen": "Andrea Ortiz cambió de 9 a 22 (+13) para Laperchia, Solana en Mails Gestionados (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T14:09:46.327487+00:00"
+  },
+  {
+    "id": 5879,
+    "resumen": "Andrea Ortiz cargó 13 para Khoury, Maximiliano en Soporte Eventual (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T14:12:03.86544+00:00"
+  },
+  {
+    "id": 5880,
+    "resumen": "Andrea Ortiz cambió de 7 a 9 (+2) para Schneider, Astrid en Soporte Eventual (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T14:13:11.332121+00:00"
+  },
+  {
+    "id": 5881,
+    "resumen": "Andrea Ortiz cambió de 16 a 17 (+1) en Internaciones › Ingresos del día (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T14:24:12.999042+00:00"
+  },
+  {
+    "id": 5882,
+    "resumen": "Andrea Ortiz cambió de 15 a 17 (+2) para Sarina, Gaston en Carga de Solicitudes (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T14:25:03.983177+00:00"
+  },
+  {
+    "id": 5883,
+    "resumen": "Andrea Ortiz cambió de 8 a 15 (+7) para Romero, Priscila en Soporte Eventual (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T14:25:34.657165+00:00"
+  },
+  {
+    "id": 5884,
+    "resumen": "Andrea Ortiz cambió de 10 a 12 (+2) para Martinez, Nahuel en Soporte Eventual (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T14:27:08.68667+00:00"
+  },
+  {
+    "id": 5885,
+    "resumen": "Andrea Ortiz cambió de 7 a 8 (+1) para Rodriguez, Florencia en Mails Gestionados (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T14:27:53.159545+00:00"
+  },
+  {
+    "id": 5886,
+    "resumen": "Andrea Ortiz borró 6 para Barduca, Flavia en Soporte Eventual (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T14:28:26.736827+00:00"
+  },
+  {
+    "id": 5887,
+    "resumen": "Andrea Ortiz cargó 6 para Schmidt, Flavia en Soporte Eventual (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T14:28:30.743261+00:00"
+  },
+  {
+    "id": 5888,
+    "resumen": "Andrea Ortiz cambió de 6 a 9 (+3) para Schmidt, Flavia en Soporte Eventual (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T14:28:33.479202+00:00"
+  },
+  {
+    "id": 5889,
+    "resumen": "Andrea Ortiz cargó 8 para Zappacosta, Antonela en Línea 7075 (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T14:28:59.786915+00:00"
+  },
+  {
+    "id": 5890,
+    "resumen": "Andrea Ortiz cambió de 9 a 10 (+1) para Zini, Ayelen en Soporte Eventual (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T14:29:28.434914+00:00"
+  },
+  {
+    "id": 5891,
+    "resumen": "Andrea Ortiz cambió de 13 a 15 (+2) para Khoury, Maximiliano en Soporte Eventual (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T14:30:02.49518+00:00"
+  },
+  {
+    "id": 5892,
+    "resumen": "Andrea Ortiz cambió de 22 a 25 (+3) para Laperchia, Solana en Mails Gestionados (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T14:30:21.453854+00:00"
+  },
+  {
+    "id": 5893,
+    "resumen": "Andrea Ortiz cambió de 9 a 10 (+1) para Schneider, Astrid en Soporte Eventual (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T14:30:45.503928+00:00"
+  },
+  {
+    "id": 5894,
+    "resumen": "Andrea Ortiz cargó 12 en General › Ingresos del día (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T14:33:41.522034+00:00"
+  },
+  {
+    "id": 5895,
+    "resumen": "Andrea Ortiz cambió de 10 a 13 (+3) en Reintegros › Ingresos del día (día 27 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T14:37:16.605826+00:00"
+  },
+  {
+    "id": 5896,
+    "resumen": "Andrea Ortiz cargó 1 en Reintegros › Ingresos del día (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T14:37:19.744211+00:00"
+  },
+  {
+    "id": 5897,
+    "resumen": "Andrea Ortiz cargó 5 en Prestadores › Ingresos del día (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T14:39:01.949632+00:00"
+  },
+  {
+    "id": 5898,
+    "resumen": "Andrea Ortiz cambió de 17 a 18 (+1) en Internaciones › Ingresos del día (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T14:42:21.193244+00:00"
+  },
+  {
+    "id": 5899,
+    "resumen": "Andrea Ortiz cambió de 19 a 20 (+1) para Zappacosta, Antonela en Línea 7075 (día 27 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T14:42:52.69028+00:00"
+  },
+  {
+    "id": 5900,
+    "resumen": "Andrea Ortiz cambió de 17 a 18 (+1) para Sarina, Gaston en Carga de Solicitudes (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T14:43:50.326386+00:00"
+  },
+  {
+    "id": 5901,
+    "resumen": "Andrea Ortiz cambió de 8 a 9 (+1) para Rodriguez, Florencia en Mails Gestionados (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T14:48:11.063337+00:00"
+  },
+  {
+    "id": 5902,
+    "resumen": "Andrea Ortiz cambió de 9 a 10 (+1) para Schmidt, Flavia en Soporte Eventual (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T14:48:31.14466+00:00"
+  },
+  {
+    "id": 5903,
+    "resumen": "Andrea Ortiz cambió de 15 a 18 (+3) para Antonini, Tatiana en Equipo de Apoyo (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T14:49:03.229501+00:00"
+  },
+  {
+    "id": 5904,
+    "resumen": "Andrea Ortiz cambió de 15 a 17 (+2) para Khoury, Maximiliano en Soporte Eventual (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T14:50:00.166234+00:00"
+  },
+  {
+    "id": 5905,
+    "resumen": "Andrea Ortiz cambió de 25 a 27 (+2) para Laperchia, Solana en Mails Gestionados (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T14:50:23.502856+00:00"
+  },
+  {
+    "id": 5906,
+    "resumen": "Andrea Ortiz cambió de 10 a 11 (+1) para Schneider, Astrid en Soporte Eventual (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T14:51:07.765642+00:00"
+  },
+  {
+    "id": 5907,
+    "resumen": "Andrea Ortiz cambió de 15 a 18 (+3) para Romero, Priscila en Soporte Eventual (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T14:52:24.290773+00:00"
+  },
+  {
+    "id": 5908,
+    "resumen": "Andrea Ortiz cambió de 12 a 15 (+3) para Martinez, Nahuel en Soporte Eventual (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T14:53:07.550478+00:00"
+  },
+  {
+    "id": 5909,
+    "resumen": "Andrea Ortiz cambió de 18 a 19 (+1) para Antonini, Tatiana en Equipo de Apoyo (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T14:54:07.665787+00:00"
+  },
+  {
+    "id": 5910,
+    "resumen": "Andrea Ortiz cambió de 6 a 9 (+3) para Muga, Florencia en Soporte Eventual (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T14:56:38.792904+00:00"
+  },
+  {
+    "id": 5911,
+    "resumen": "Andrea Ortiz cambió de 2 a 3 (+1) en Farmacia › Ingresos del día (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T14:57:47.242355+00:00"
+  },
+  {
+    "id": 5912,
+    "resumen": "Andrea Ortiz cambió de 12 a 47 (+35) para Redigonda, Macarena en Soporte Eventual (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T14:58:35.135237+00:00"
+  },
+  {
+    "id": 5913,
+    "resumen": "Andrea Ortiz cambió de 18 a 21 (+3) para Sarina, Gaston en Carga de Solicitudes (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T14:59:06.791777+00:00"
+  },
+  {
+    "id": 5914,
+    "resumen": "Andrea Ortiz cambió de 9 a 10 (+1) para Muga, Florencia en Soporte Eventual (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T15:00:57.1901+00:00"
+  },
+  {
+    "id": 5915,
+    "resumen": "Andrea Ortiz cambió de 8 a 9 (+1) para Zappacosta, Antonela en Línea 7075 (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T15:01:46.255073+00:00"
+  },
+  {
+    "id": 5916,
+    "resumen": "Andrea Ortiz cambió de 18 a 19 (+1) para Romero, Priscila en Soporte Eventual (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T15:02:04.221373+00:00"
+  },
+  {
+    "id": 5917,
+    "resumen": "Andrea Ortiz cambió de 9 a 11 (+2) para Rodriguez, Florencia en Mails Gestionados (día 28 de Noviembre)",
+    "updated_by": "Andrea Ortiz",
+    "created_at": "2026-11-28T15:03:12.49345+00:00"
   }
 ]

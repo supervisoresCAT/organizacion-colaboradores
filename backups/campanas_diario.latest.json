@@ -54614,6 +54614,15 @@
   {
     "year": 2026,
     "month": 10,
+    "row_key": "farmacia_der",
+    "day": 27,
+    "valor": 1,
+    "updated_by": "Andrea Ortiz",
+    "updated_at": "2026-11-28T13:02:08.621827+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 10,
     "row_key": "farmacia_ing",
     "day": 1,
     "valor": 10,
@@ -54850,9 +54859,18 @@
     "month": 10,
     "row_key": "farmacia_ing",
     "day": 27,
-    "valor": 48,
-    "updated_by": "florencia",
-    "updated_at": "2026-11-27T22:07:25.47896+00:00"
+    "valor": 53,
+    "updated_by": "Andrea Ortiz",
+    "updated_at": "2026-11-28T12:21:03.165282+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "row_key": "farmacia_ing",
+    "day": 28,
+    "valor": 3,
+    "updated_by": "Andrea Ortiz",
+    "updated_at": "2026-11-28T14:57:47.034508+00:00"
   },
   {
     "year": 2026,
@@ -55051,6 +55069,15 @@
     "valor": 46,
     "updated_by": "Andrea Ortiz",
     "updated_at": "2026-11-27T13:10:41.561397+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "row_key": "general_der",
+    "day": 27,
+    "valor": 38,
+    "updated_by": "Andrea Ortiz",
+    "updated_at": "2026-11-28T13:02:55.684169+00:00"
   },
   {
     "year": 2026,
@@ -55291,9 +55318,18 @@
     "month": 10,
     "row_key": "general_ing",
     "day": 27,
-    "valor": 101,
-    "updated_by": "florencia",
-    "updated_at": "2026-11-27T22:07:11.740851+00:00"
+    "valor": 111,
+    "updated_by": "Andrea Ortiz",
+    "updated_at": "2026-11-28T11:25:32.17689+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "row_key": "general_ing",
+    "day": 28,
+    "valor": 12,
+    "updated_by": "Andrea Ortiz",
+    "updated_at": "2026-11-28T14:33:41.252375+00:00"
   },
   {
     "year": 2026,
@@ -55465,6 +55501,15 @@
     "valor": 86,
     "updated_by": "Maira",
     "updated_at": "2026-11-27T12:13:56.833045+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "row_key": "prestadores_der",
+    "day": 27,
+    "valor": 82,
+    "updated_by": "Andrea Ortiz",
+    "updated_at": "2026-11-28T13:01:04.353877+00:00"
   },
   {
     "year": 2026,
@@ -55705,9 +55750,18 @@
     "month": 10,
     "row_key": "prestadores_ing",
     "day": 27,
-    "valor": 68,
-    "updated_by": "florencia",
-    "updated_at": "2026-11-27T22:07:43.498431+00:00"
+    "valor": 171,
+    "updated_by": "Andrea Ortiz",
+    "updated_at": "2026-11-28T12:06:45.585096+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "row_key": "prestadores_ing",
+    "day": 28,
+    "valor": 5,
+    "updated_by": "Andrea Ortiz",
+    "updated_at": "2026-11-28T14:39:01.725834+00:00"
   },
   {
     "year": 2026,
@@ -55888,6 +55942,15 @@
     "valor": 10,
     "updated_by": "Andrea Ortiz",
     "updated_at": "2026-11-27T13:12:31.121258+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "row_key": "reintegros_der",
+    "day": 27,
+    "valor": 7,
+    "updated_by": "Andrea Ortiz",
+    "updated_at": "2026-11-28T13:01:24.53166+00:00"
   },
   {
     "year": 2026,
@@ -56128,9 +56191,18 @@
     "month": 10,
     "row_key": "reintegros_ing",
     "day": 27,
-    "valor": 10,
+    "valor": 13,
     "updated_by": "Andrea Ortiz",
-    "updated_at": "2026-11-27T18:00:08.268637+00:00"
+    "updated_at": "2026-11-28T14:37:16.376744+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "row_key": "reintegros_ing",
+    "day": 28,
+    "valor": 1,
+    "updated_by": "Andrea Ortiz",
+    "updated_at": "2026-11-28T14:37:19.546211+00:00"
   },
   {
     "year": 2026,
@@ -56362,9 +56434,9 @@
     "month": 10,
     "row_key": "wa_ambulatorio_ing",
     "day": 27,
-    "valor": 27,
-    "updated_by": "florencia",
-    "updated_at": "2026-11-27T22:08:14.597399+00:00"
+    "valor": 31,
+    "updated_by": "Andrea Ortiz",
+    "updated_at": "2026-11-28T11:25:43.669838+00:00"
   },
   {
     "year": 2026,
@@ -57010,9 +57082,18 @@
     "month": 10,
     "row_key": "wa_internaciones_ing",
     "day": 27,
-    "valor": 100,
-    "updated_by": "florencia",
-    "updated_at": "2026-11-27T22:11:00.315921+00:00"
+    "valor": 104,
+    "updated_by": "Andrea Ortiz",
+    "updated_at": "2026-11-28T11:27:48.222229+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "row_key": "wa_internaciones_ing",
+    "day": 28,
+    "valor": 18,
+    "updated_by": "Andrea Ortiz",
+    "updated_at": "2026-11-28T14:42:20.963946+00:00"
   },
   {
     "year": 2026,
@@ -57109,8 +57190,8 @@
     "month": 10,
     "row_key": "wa_programas_especiales_ing",
     "day": 27,
-    "valor": 4,
-    "updated_by": "florencia",
-    "updated_at": "2026-11-27T22:08:24.044007+00:00"
+    "valor": 7,
+    "updated_by": "Andrea Ortiz",
+    "updated_at": "2026-11-28T11:53:18.265397+00:00"
   }
 ]

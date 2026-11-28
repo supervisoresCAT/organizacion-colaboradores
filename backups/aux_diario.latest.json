@@ -131743,6 +131743,16 @@
     "year": 2026,
     "month": 10,
     "categoria": "apoyo",
+    "auxiliar": "Antonini, Tatiana",
+    "day": 28,
+    "valor": 19,
+    "updated_by": "Andrea Ortiz",
+    "updated_at": "2026-11-28T14:54:07.449851+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "categoria": "apoyo",
     "auxiliar": "Eguiazu, Agustina",
     "day": 2,
     "valor": 4,
@@ -132608,6 +132618,16 @@
     "valor": 26,
     "updated_by": "florencia",
     "updated_at": "2026-11-18T21:43:12.792+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "categoria": "brigadas",
+    "auxiliar": "Barduca, Flavia",
+    "day": 28,
+    "valor": 0,
+    "updated_by": "Andrea Ortiz",
+    "updated_at": "2026-11-28T14:28:26.544624+00:00"
   },
   {
     "year": 2026,
@@ -133503,6 +133523,16 @@
     "year": 2026,
     "month": 10,
     "categoria": "brigadas",
+    "auxiliar": "Khoury, Maximiliano",
+    "day": 28,
+    "valor": 17,
+    "updated_by": "Andrea Ortiz",
+    "updated_at": "2026-11-28T14:49:59.970938+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "categoria": "brigadas",
     "auxiliar": "Ludueña, Rocio del Valle",
     "day": 6,
     "valor": 7,
@@ -133703,6 +133733,16 @@
     "year": 2026,
     "month": 10,
     "categoria": "brigadas",
+    "auxiliar": "Martinez, Nahuel",
+    "day": 28,
+    "valor": 15,
+    "updated_by": "Andrea Ortiz",
+    "updated_at": "2026-11-28T14:53:07.304881+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "categoria": "brigadas",
     "auxiliar": "Montero, Iara",
     "day": 7,
     "valor": 11,
@@ -133793,6 +133833,16 @@
     "year": 2026,
     "month": 10,
     "categoria": "brigadas",
+    "auxiliar": "Muga, Florencia",
+    "day": 28,
+    "valor": 10,
+    "updated_by": "Andrea Ortiz",
+    "updated_at": "2026-11-28T15:00:56.991395+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "categoria": "brigadas",
     "auxiliar": "Ocanto, Mateo",
     "day": 22,
     "valor": 0,
@@ -133878,6 +133928,16 @@
     "valor": 0,
     "updated_by": "Andrea Ortiz",
     "updated_at": "2026-11-17T18:00:12.772+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "categoria": "brigadas",
+    "auxiliar": "Redigonda, Macarena",
+    "day": 28,
+    "valor": 47,
+    "updated_by": "Andrea Ortiz",
+    "updated_at": "2026-11-28T14:58:34.927037+00:00"
   },
   {
     "year": 2026,
@@ -134053,6 +134113,16 @@
     "year": 2026,
     "month": 10,
     "categoria": "brigadas",
+    "auxiliar": "Romero, Priscila",
+    "day": 28,
+    "valor": 19,
+    "updated_by": "Andrea Ortiz",
+    "updated_at": "2026-11-28T15:02:04.027202+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "categoria": "brigadas",
     "auxiliar": "Rubiolo, Valentina",
     "day": 4,
     "valor": 4,
@@ -134168,6 +134238,26 @@
     "valor": 24,
     "updated_by": "Andrea Ortiz",
     "updated_at": "2026-11-05T18:35:56.139+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "categoria": "brigadas",
+    "auxiliar": "Schmidt, Flavia",
+    "day": 28,
+    "valor": 10,
+    "updated_by": "Andrea Ortiz",
+    "updated_at": "2026-11-28T14:48:30.934082+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "categoria": "brigadas",
+    "auxiliar": "Schneider, Astrid",
+    "day": 28,
+    "valor": 11,
+    "updated_by": "Andrea Ortiz",
+    "updated_at": "2026-11-28T14:51:07.568785+00:00"
   },
   {
     "year": 2026,
@@ -134358,6 +134448,16 @@
     "valor": 6,
     "updated_by": "Florencia",
     "updated_at": "2026-11-26T21:08:16.505729+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "categoria": "brigadas",
+    "auxiliar": "Zini, Ayelen",
+    "day": 28,
+    "valor": 10,
+    "updated_by": "Andrea Ortiz",
+    "updated_at": "2026-11-28T14:29:28.220741+00:00"
   },
   {
     "year": 2026,
@@ -135148,6 +135248,16 @@
     "valor": 16,
     "updated_by": "Mateo Ocanto",
     "updated_at": "2026-11-07T15:08:01.215+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "categoria": "carga",
+    "auxiliar": "Sarina, Gaston",
+    "day": 28,
+    "valor": 21,
+    "updated_by": "Andrea Ortiz",
+    "updated_at": "2026-11-28T14:59:06.594077+00:00"
   },
   {
     "year": 2026,
@@ -136355,9 +136465,19 @@
     "categoria": "linea7075",
     "auxiliar": "Zappacosta, Antonela",
     "day": 27,
-    "valor": 19,
-    "updated_by": "florencia",
-    "updated_at": "2026-11-27T21:51:33.503814+00:00"
+    "valor": 20,
+    "updated_by": "Andrea Ortiz",
+    "updated_at": "2026-11-28T14:42:52.480264+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "categoria": "linea7075",
+    "auxiliar": "Zappacosta, Antonela",
+    "day": 28,
+    "valor": 9,
+    "updated_by": "Andrea Ortiz",
+    "updated_at": "2026-11-28T15:01:46.057229+00:00"
   },
   {
     "year": 2026,
@@ -136628,6 +136748,16 @@
     "valor": 11,
     "updated_by": "Andrea Ortiz",
     "updated_at": "2026-11-18T12:39:54.859+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "categoria": "mails",
+    "auxiliar": "Laperchia, Solana",
+    "day": 28,
+    "valor": 27,
+    "updated_by": "Andrea Ortiz",
+    "updated_at": "2026-11-28T14:50:23.275445+00:00"
   },
   {
     "year": 2026,
@@ -137418,6 +137548,16 @@
     "valor": 12,
     "updated_by": "florencia",
     "updated_at": "2026-11-27T18:50:59.868369+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "categoria": "mails",
+    "auxiliar": "Rodriguez, Florencia",
+    "day": 28,
+    "valor": 11,
+    "updated_by": "Andrea Ortiz",
+    "updated_at": "2026-11-28T15:03:12.280358+00:00"
   },
   {
     "year": 2026,
