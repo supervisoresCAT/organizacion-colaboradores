@@ -35938,5 +35938,569 @@
     "resumen": "florencia cambió de 26 a 27 (+1) para Unno, Catalina en Mails Gestionados (día 30 de Noviembre)",
     "updated_by": "florencia",
     "created_at": "2026-11-30T22:06:08.43085+00:00"
+  },
+  {
+    "id": 6062,
+    "resumen": "Maira cambió de 167 a 177 (+10) en Prestadores › Ingresos del día (día 30 de Noviembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-01T10:54:03.114543+00:00"
+  },
+  {
+    "id": 6063,
+    "resumen": "Maira cambió de 177 a 181 (+4) en Prestadores › Ingresos del día (día 30 de Noviembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-01T11:28:00.937775+00:00"
+  },
+  {
+    "id": 6064,
+    "resumen": "Ale cargó 524 en Whatsapp › General (día 30 de Noviembre)",
+    "updated_by": "Ale",
+    "created_at": "2026-12-01T12:08:00.715441+00:00"
+  },
+  {
+    "id": 6065,
+    "resumen": "Ale cargó 327 en Whatsapp › Autorizaciones (día 30 de Noviembre)",
+    "updated_by": "Ale",
+    "created_at": "2026-12-01T12:08:09.96237+00:00"
+  },
+  {
+    "id": 6066,
+    "resumen": "Ale cargó 33 para Acosta, Maria Sol en Atención WhatsApp (día 30 de Noviembre)",
+    "updated_by": "Ale",
+    "created_at": "2026-12-01T12:08:33.577632+00:00"
+  },
+  {
+    "id": 6067,
+    "resumen": "Ale cargó 32 para Aguilar, Cecilia en Atención WhatsApp (día 30 de Noviembre)",
+    "updated_by": "Ale",
+    "created_at": "2026-12-01T12:08:54.328496+00:00"
+  },
+  {
+    "id": 6068,
+    "resumen": "Ale cargó 23 para Andreu, Maira en Atención WhatsApp (día 30 de Noviembre)",
+    "updated_by": "Ale",
+    "created_at": "2026-12-01T12:09:24.896832+00:00"
+  },
+  {
+    "id": 6069,
+    "resumen": "Ale cargó 36 para Antonini, Tatiana en Atención WhatsApp (día 30 de Noviembre)",
+    "updated_by": "Ale",
+    "created_at": "2026-12-01T12:09:35.580891+00:00"
+  },
+  {
+    "id": 6070,
+    "resumen": "Ale cargó 39 para Ayala, Carolina en Atención WhatsApp (día 30 de Noviembre)",
+    "updated_by": "Ale",
+    "created_at": "2026-12-01T12:09:51.046865+00:00"
+  },
+  {
+    "id": 6071,
+    "resumen": "Ale cargó 5 para Barduca, Flavia en Atención WhatsApp (día 30 de Noviembre)",
+    "updated_by": "Ale",
+    "created_at": "2026-12-01T12:10:06.032513+00:00"
+  },
+  {
+    "id": 6072,
+    "resumen": "Ale cargó 44 para Benitez, Sebastian en Atención WhatsApp (día 30 de Noviembre)",
+    "updated_by": "Ale",
+    "created_at": "2026-12-01T12:10:18.5864+00:00"
+  },
+  {
+    "id": 6073,
+    "resumen": "Ale cargó 11 para Capaldi, Camila en Atención WhatsApp (día 30 de Noviembre)",
+    "updated_by": "Ale",
+    "created_at": "2026-12-01T12:10:32.510031+00:00"
+  },
+  {
+    "id": 6074,
+    "resumen": "Ale cargó 24 para Armua, Gonzalo en Atención WhatsApp (día 30 de Noviembre)",
+    "updated_by": "Ale",
+    "created_at": "2026-12-01T12:10:56.127713+00:00"
+  },
+  {
+    "id": 6075,
+    "resumen": "Ale cargó 49 para Carello, Belen en Atención WhatsApp (día 30 de Noviembre)",
+    "updated_by": "Ale",
+    "created_at": "2026-12-01T12:11:04.990723+00:00"
+  },
+  {
+    "id": 6076,
+    "resumen": "Ale borró 49 para Carello, Belen en Atención WhatsApp (día 30 de Noviembre)",
+    "updated_by": "Ale",
+    "created_at": "2026-12-01T12:11:22.173998+00:00"
+  },
+  {
+    "id": 6077,
+    "resumen": "Ale cargó 49 para Carpensano, Paula en Atención WhatsApp (día 30 de Noviembre)",
+    "updated_by": "Ale",
+    "created_at": "2026-12-01T12:11:30.703212+00:00"
+  },
+  {
+    "id": 6078,
+    "resumen": "Ale cargó 40 para Dayer, Federico en Atención WhatsApp (día 30 de Noviembre)",
+    "updated_by": "Ale",
+    "created_at": "2026-12-01T12:11:54.202362+00:00"
+  },
+  {
+    "id": 6079,
+    "resumen": "Ale cargó 12 para Gaitan, Joaquin en Atención WhatsApp (día 30 de Noviembre)",
+    "updated_by": "Ale",
+    "created_at": "2026-12-01T12:12:25.225674+00:00"
+  },
+  {
+    "id": 6080,
+    "resumen": "Ale cargó 27 para Giudice, Franco en Atención WhatsApp (día 30 de Noviembre)",
+    "updated_by": "Ale",
+    "created_at": "2026-12-01T12:12:40.076554+00:00"
+  },
+  {
+    "id": 6081,
+    "resumen": "Ale cargó 39 para Jaure, Florencia en Atención WhatsApp (día 30 de Noviembre)",
+    "updated_by": "Ale",
+    "created_at": "2026-12-01T12:12:59.120088+00:00"
+  },
+  {
+    "id": 6082,
+    "resumen": "Ale cargó 39 para Martinez, Nahuel en Atención WhatsApp (día 30 de Noviembre)",
+    "updated_by": "Ale",
+    "created_at": "2026-12-01T12:13:36.954745+00:00"
+  },
+  {
+    "id": 6083,
+    "resumen": "Ale cargó 24 para Pierini, Clementina en Atención WhatsApp (día 30 de Noviembre)",
+    "updated_by": "Ale",
+    "created_at": "2026-12-01T12:14:13.338108+00:00"
+  },
+  {
+    "id": 6084,
+    "resumen": "Ale cargó 34 para Prieto, Bruno Rene en Atención WhatsApp (día 30 de Noviembre)",
+    "updated_by": "Ale",
+    "created_at": "2026-12-01T12:14:28.208933+00:00"
+  },
+  {
+    "id": 6085,
+    "resumen": "Ale cargó 21 para Regazzoni, Bruno en Atención WhatsApp (día 30 de Noviembre)",
+    "updated_by": "Ale",
+    "created_at": "2026-12-01T12:14:37.446309+00:00"
+  },
+  {
+    "id": 6086,
+    "resumen": "Ale cargó 50 para Romagnoli, Brisa en Atención WhatsApp (día 30 de Noviembre)",
+    "updated_by": "Ale",
+    "created_at": "2026-12-01T12:14:49.655478+00:00"
+  },
+  {
+    "id": 6087,
+    "resumen": "Ale cargó 8 para Romero, Cristian en Atención WhatsApp (día 30 de Noviembre)",
+    "updated_by": "Ale",
+    "created_at": "2026-12-01T12:15:01.557172+00:00"
+  },
+  {
+    "id": 6088,
+    "resumen": "Ale cargó 6 para Scattolini, Melisa en Atención WhatsApp (día 30 de Noviembre)",
+    "updated_by": "Ale",
+    "created_at": "2026-12-01T12:15:11.278017+00:00"
+  },
+  {
+    "id": 6089,
+    "resumen": "Ale cargó 48 para Schdmit, Flavia en Atención WhatsApp (día 30 de Noviembre)",
+    "updated_by": "Ale",
+    "created_at": "2026-12-01T12:15:29.805257+00:00"
+  },
+  {
+    "id": 6090,
+    "resumen": "Ale cargó 36 para Sovrano, Gerónimo en Atención WhatsApp (día 30 de Noviembre)",
+    "updated_by": "Ale",
+    "created_at": "2026-12-01T12:15:51.729017+00:00"
+  },
+  {
+    "id": 6091,
+    "resumen": "Ale cargó 28 para Villareal, Agostina en Atención WhatsApp (día 30 de Noviembre)",
+    "updated_by": "Ale",
+    "created_at": "2026-12-01T12:16:18.465944+00:00"
+  },
+  {
+    "id": 6092,
+    "resumen": "Ale cargó 7 para Carpenzano, Micaela en Atención WhatsApp (día 30 de Noviembre)",
+    "updated_by": "Ale",
+    "created_at": "2026-12-01T12:16:49.958066+00:00"
+  },
+  {
+    "id": 6093,
+    "resumen": "Ale cargó 48 para Fazzino, Melisa en Atención WhatsApp (día 30 de Noviembre)",
+    "updated_by": "Ale",
+    "created_at": "2026-12-01T12:16:59.162943+00:00"
+  },
+  {
+    "id": 6094,
+    "resumen": "Ale cargó 36 para Rubiolo, Valentina en Atención WhatsApp (día 30 de Noviembre)",
+    "updated_by": "Ale",
+    "created_at": "2026-12-01T12:17:19.401115+00:00"
+  },
+  {
+    "id": 6095,
+    "resumen": "Ale cargó 38 para Viñas, Julieta Sofia en Atención WhatsApp (día 30 de Noviembre)",
+    "updated_by": "Ale",
+    "created_at": "2026-12-01T12:17:52.028811+00:00"
+  },
+  {
+    "id": 6096,
+    "resumen": "Ale cargó 33 para Muga, Florencia en Atención WhatsApp (día 30 de Noviembre)",
+    "updated_by": "Ale",
+    "created_at": "2026-12-01T12:18:03.85307+00:00"
+  },
+  {
+    "id": 6097,
+    "resumen": "Ale cargó 40 para Ravelo, Facundo en Atención WhatsApp (día 30 de Noviembre)",
+    "updated_by": "Ale",
+    "created_at": "2026-12-01T12:19:10.450324+00:00"
+  },
+  {
+    "id": 6098,
+    "resumen": "Mateo Ocanto cambió de 133 a 145 (+12) en General › Ingresos del día (día 30 de Noviembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-01T15:02:59.789948+00:00"
+  },
+  {
+    "id": 6099,
+    "resumen": "Mateo Ocanto cambió de 45 a 64 (+19) en Farmacia › Ingresos del día (día 30 de Noviembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-01T15:03:07.079359+00:00"
+  },
+  {
+    "id": 6100,
+    "resumen": "Mateo Ocanto cargó 54 en General › Derivaciones del día (día 30 de Noviembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-01T15:03:11.343217+00:00"
+  },
+  {
+    "id": 6101,
+    "resumen": "Mateo Ocanto cargó 1 en Farmacia › Derivaciones del día (día 30 de Noviembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-01T15:03:14.999215+00:00"
+  },
+  {
+    "id": 6102,
+    "resumen": "Mateo Ocanto cambió de 181 a 218 (+37) en Prestadores › Ingresos del día (día 30 de Noviembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-01T15:03:25.184182+00:00"
+  },
+  {
+    "id": 6103,
+    "resumen": "Mateo Ocanto cargó 137 en Prestadores › Derivaciones del día (día 30 de Noviembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-01T15:03:30.137898+00:00"
+  },
+  {
+    "id": 6104,
+    "resumen": "Mateo Ocanto cambió de 15 a 58 (+43) en Reintegros › Ingresos del día (día 30 de Noviembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-01T15:03:38.062322+00:00"
+  },
+  {
+    "id": 6105,
+    "resumen": "Mateo Ocanto cargó 4 en Reintegros › Derivaciones del día (día 30 de Noviembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-01T15:03:41.699606+00:00"
+  },
+  {
+    "id": 6106,
+    "resumen": "Mateo Ocanto cambió de 35 a 37 (+2) en Ambulatorio › Ingresos del día (día 30 de Noviembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-01T15:03:50.157115+00:00"
+  },
+  {
+    "id": 6107,
+    "resumen": "Mateo Ocanto cambió de 114 a 122 (+8) en Internaciones › Ingresos del día (día 30 de Noviembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-01T15:03:56.466032+00:00"
+  },
+  {
+    "id": 6108,
+    "resumen": "Mateo Ocanto cargó 3 en Auditoría de Farmacia › Ingresos del día (día 30 de Noviembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-01T15:03:59.416639+00:00"
+  },
+  {
+    "id": 6109,
+    "resumen": "Mateo Ocanto cargó 9 en Farmacia › Ingresos del día (día 1 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-01T15:36:51.749894+00:00"
+  },
+  {
+    "id": 6110,
+    "resumen": "Mateo Ocanto cargó 43 en Prestadores › Ingresos del día (día 1 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-01T15:37:05.577866+00:00"
+  },
+  {
+    "id": 6111,
+    "resumen": "Mateo Ocanto cargó 2 en Reintegros › Ingresos del día (día 1 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-01T15:37:10.423435+00:00"
+  },
+  {
+    "id": 6112,
+    "resumen": "Mateo Ocanto cargó 25 en Ambulatorio › Ingresos del día (día 1 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-01T15:37:22.121915+00:00"
+  },
+  {
+    "id": 6113,
+    "resumen": "Mateo Ocanto cargó 1 en Auditoría de Farmacia › Ingresos del día (día 1 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-01T15:37:26.595555+00:00"
+  },
+  {
+    "id": 6114,
+    "resumen": "Mateo Ocanto cargó 60 en Internaciones › Ingresos del día (día 1 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-01T15:37:49.790021+00:00"
+  },
+  {
+    "id": 6115,
+    "resumen": "Mateo Ocanto cargó 1 para Rodriguez, Valentina en Carga de Solicitudes (día 1 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-01T15:38:08.139379+00:00"
+  },
+  {
+    "id": 6116,
+    "resumen": "Maira cargó 4 para Macaudiere, Rocio en Atención WhatsApp (día 1 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-01T16:28:01.390627+00:00"
+  },
+  {
+    "id": 6117,
+    "resumen": "Maira borró 4 para Macaudiere, Rocio en Atención WhatsApp (día 1 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-01T16:28:15.29045+00:00"
+  },
+  {
+    "id": 6118,
+    "resumen": "Maira cargó 4 para Macaudiere, Rocio en Mails Gestionados (día 1 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-01T16:28:21.111904+00:00"
+  },
+  {
+    "id": 6119,
+    "resumen": "Maira cargó 2 para Venturino, Milagros en Redes Respondidos (día 1 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-01T16:41:16.926464+00:00"
+  },
+  {
+    "id": 6120,
+    "resumen": "Maira cargó 85 para Laperchia, Solana en Carga de Solicitudes (día 1 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-01T16:43:10.792257+00:00"
+  },
+  {
+    "id": 6121,
+    "resumen": "Maira cambió de 85 a 86 (+1) para Laperchia, Solana en Carga de Solicitudes (día 1 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-01T16:53:57.879456+00:00"
+  },
+  {
+    "id": 6122,
+    "resumen": "Maira cargó 13 para Redigonda, Macarena en Carga de Solicitudes (día 1 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-01T16:55:57.416668+00:00"
+  },
+  {
+    "id": 6123,
+    "resumen": "Maira cargó 29 para Murolo, Jonatan en Carga de Solicitudes (día 1 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-01T16:58:56.690409+00:00"
+  },
+  {
+    "id": 6124,
+    "resumen": "Maira cargó 24 para Pascuale, Paula en Mails Gestionados (día 1 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-01T17:04:10.163824+00:00"
+  },
+  {
+    "id": 6125,
+    "resumen": "Maira cargó 10 para Perez, Melina en Mails Gestionados (día 1 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-01T17:07:04.289558+00:00"
+  },
+  {
+    "id": 6126,
+    "resumen": "Maira cargó 17 para Gonzalez, Ma. De los Angeles en Mails Gestionados (día 1 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-01T17:08:21.484989+00:00"
+  },
+  {
+    "id": 6127,
+    "resumen": "Maira cargó 6 para Menotti, Aranda Giuliana en Línea 7075 (día 1 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-01T17:10:21.574302+00:00"
+  },
+  {
+    "id": 6128,
+    "resumen": "Maira cargó 34 para Culcuy, Yenit en Línea 7075 (día 1 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-01T17:12:11.781046+00:00"
+  },
+  {
+    "id": 6129,
+    "resumen": "Maira cargó 10 para Perri, German en Línea 7075 (día 1 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-01T17:26:57.607768+00:00"
+  },
+  {
+    "id": 6130,
+    "resumen": "Maira cargó 20 para Zappacosta, Antonela en Línea 7075 (día 1 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-01T17:28:15.346231+00:00"
+  },
+  {
+    "id": 6131,
+    "resumen": "Maira cargó 13 para Romero, Ximena en Línea 7075 (día 1 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-01T17:32:17.198272+00:00"
+  },
+  {
+    "id": 6132,
+    "resumen": "Maira cargó 9 para Alvado, Gisela en Línea 7075 (día 1 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-01T17:39:26.317016+00:00"
+  },
+  {
+    "id": 6133,
+    "resumen": "Maira cargó 8 para Faccioli, Sofia en Equipo de Apoyo (día 1 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-01T17:40:49.673211+00:00"
+  },
+  {
+    "id": 6134,
+    "resumen": "Maira cargó 9 para Cosimano, Ivana en Soporte Eventual (día 1 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-01T17:42:35.784631+00:00"
+  },
+  {
+    "id": 6135,
+    "resumen": "Maira cargó 8 para Capaldi, Camila en Soporte Eventual (día 1 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-01T17:45:11.076862+00:00"
+  },
+  {
+    "id": 6136,
+    "resumen": "Maira cargó 5 para Sozio, Marco en Soporte Eventual (día 1 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-01T17:46:56.978233+00:00"
+  },
+  {
+    "id": 6137,
+    "resumen": "Maira cargó 43 para Venturino, Milagros en Mails Gestionados (día 1 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-01T17:49:44.554336+00:00"
+  },
+  {
+    "id": 6138,
+    "resumen": "Maira cargó 11 para Machado, Natalia en Mails Gestionados (día 1 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-01T17:52:58.593511+00:00"
+  },
+  {
+    "id": 6139,
+    "resumen": "Maira cargó 8 para Regazzoni, Bruno en Mails Gestionados (día 1 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-01T17:55:46.422987+00:00"
+  },
+  {
+    "id": 6140,
+    "resumen": "Maira cambió de 2 a 5 (+3) en Reintegros › Ingresos del día (día 1 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-01T17:56:38.486148+00:00"
+  },
+  {
+    "id": 6141,
+    "resumen": "Maira cambió de 43 a 103 (+60) en Prestadores › Ingresos del día (día 1 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-01T17:57:06.370555+00:00"
+  },
+  {
+    "id": 6142,
+    "resumen": "Maira cambió de 9 a 20 (+11) en Farmacia › Ingresos del día (día 1 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-01T17:57:18.556536+00:00"
+  },
+  {
+    "id": 6143,
+    "resumen": "Maira cargó 67 en General › Ingresos del día (día 1 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-01T17:57:54.800181+00:00"
+  },
+  {
+    "id": 6144,
+    "resumen": "Maira cambió de 25 a 34 (+9) en Ambulatorio › Ingresos del día (día 1 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-01T17:58:09.61903+00:00"
+  },
+  {
+    "id": 6145,
+    "resumen": "Maira cambió de 60 a 77 (+17) en Internaciones › Ingresos del día (día 1 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-01T17:58:28.096527+00:00"
+  },
+  {
+    "id": 6146,
+    "resumen": "Florencia cambió de 24 a 27 (+3) para Pascuale, Paula en Mails Gestionados (día 1 de Diciembre)",
+    "updated_by": "Florencia",
+    "created_at": "2026-12-01T18:23:10.088634+00:00"
+  },
+  {
+    "id": 6147,
+    "resumen": "Florencia cambió de 29 a 36 (+7) para Murolo, Jonatan en Carga de Solicitudes (día 1 de Diciembre)",
+    "updated_by": "Florencia",
+    "created_at": "2026-12-01T18:24:29.10222+00:00"
+  },
+  {
+    "id": 6148,
+    "resumen": "Florencia cambió de 34 a 35 (+1) para Culcuy, Yenit en Línea 7075 (día 1 de Diciembre)",
+    "updated_by": "Florencia",
+    "created_at": "2026-12-01T18:33:50.439596+00:00"
+  },
+  {
+    "id": 6149,
+    "resumen": "Florencia cambió de 17 a 23 (+6) para Gonzalez, Ma. De los Angeles en Mails Gestionados (día 1 de Diciembre)",
+    "updated_by": "Florencia",
+    "created_at": "2026-12-01T18:37:24.786898+00:00"
+  },
+  {
+    "id": 6150,
+    "resumen": "Florencia cargó 10 para Redigonda, Macarena en Mails Gestionados (día 1 de Diciembre)",
+    "updated_by": "Florencia",
+    "created_at": "2026-12-01T18:39:32.294125+00:00"
+  },
+  {
+    "id": 6151,
+    "resumen": "florencia cambió de 8 a 23 (+15) para Faccioli, Sofia en Equipo de Apoyo (día 1 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-01T19:27:28.477087+00:00"
+  },
+  {
+    "id": 6152,
+    "resumen": "florencia cargó 8 para Franco, Sybela Maria en Equipo de Apoyo (día 1 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-01T19:33:20.50458+00:00"
+  },
+  {
+    "id": 6153,
+    "resumen": "florencia cargó 4 para Romero, Priscila en Soporte Eventual (día 1 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-01T19:33:53.298526+00:00"
+  },
+  {
+    "id": 6154,
+    "resumen": "florencia borró 8 para Franco, Sybela Maria en Equipo de Apoyo (día 1 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-01T19:34:12.265187+00:00"
+  },
+  {
+    "id": 6155,
+    "resumen": "florencia cargó 8 para Franco, Sybela Maria en Soporte Eventual (día 1 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-01T19:34:18.35305+00:00"
   }
 ]
