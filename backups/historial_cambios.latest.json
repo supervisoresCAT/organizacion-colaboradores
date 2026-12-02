@@ -36502,5 +36502,479 @@
     "resumen": "florencia cargó 8 para Franco, Sybela Maria en Soporte Eventual (día 1 de Diciembre)",
     "updated_by": "florencia",
     "created_at": "2026-12-01T19:34:18.35305+00:00"
+  },
+  {
+    "id": 6156,
+    "resumen": "florencia cambió de 13 a 43 (+30) para Redigonda, Macarena en Carga de Solicitudes (día 1 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-01T20:46:16.608556+00:00"
+  },
+  {
+    "id": 6157,
+    "resumen": "florencia cambió de 10 a 22 (+12) para Perez, Melina en Mails Gestionados (día 1 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-01T20:47:31.391957+00:00"
+  },
+  {
+    "id": 6158,
+    "resumen": "florencia cargó 12 para Unno, Catalina en Mails Gestionados (día 1 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-01T20:50:37.280077+00:00"
+  },
+  {
+    "id": 6159,
+    "resumen": "florencia cambió de 20 a 27 (+7) para Zappacosta, Antonela en Línea 7075 (día 1 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-01T20:52:39.324993+00:00"
+  },
+  {
+    "id": 6160,
+    "resumen": "florencia cambió de 9 a 21 (+12) para Alvado, Gisela en Línea 7075 (día 1 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-01T20:56:08.363986+00:00"
+  },
+  {
+    "id": 6161,
+    "resumen": "florencia cargó 12 para Eguiazu, Agustina en Soporte Eventual (día 1 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-01T20:59:30.81865+00:00"
+  },
+  {
+    "id": 6162,
+    "resumen": "florencia cambió de 43 a 49 (+6) para Redigonda, Macarena en Carga de Solicitudes (día 1 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-01T21:16:47.506838+00:00"
+  },
+  {
+    "id": 6163,
+    "resumen": "florencia cambió de 36 a 38 (+2) para Murolo, Jonatan en Carga de Solicitudes (día 1 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-01T21:17:33.305403+00:00"
+  },
+  {
+    "id": 6164,
+    "resumen": "florencia cambió de 12 a 17 (+5) para Unno, Catalina en Mails Gestionados (día 1 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-01T21:18:44.498291+00:00"
+  },
+  {
+    "id": 6165,
+    "resumen": "florencia cambió de 6 a 15 (+9) para Menotti, Aranda Giuliana en Línea 7075 (día 1 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-01T21:22:54.235761+00:00"
+  },
+  {
+    "id": 6166,
+    "resumen": "florencia cambió de 23 a 32 (+9) para Faccioli, Sofia en Equipo de Apoyo (día 1 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-01T21:23:47.925084+00:00"
+  },
+  {
+    "id": 6167,
+    "resumen": "florencia cargó 1 para Carello, Belen en Soporte Eventual (día 1 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-01T21:26:19.668362+00:00"
+  },
+  {
+    "id": 6168,
+    "resumen": "florencia cargó 5 para Fernandez, Juan Pablo en Soporte Eventual (día 1 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-01T21:34:34.424556+00:00"
+  },
+  {
+    "id": 6169,
+    "resumen": "florencia cambió de 11 a 31 (+20) para Machado, Natalia en Mails Gestionados (día 1 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-01T21:36:36.823424+00:00"
+  },
+  {
+    "id": 6170,
+    "resumen": "florencia cambió de 67 a 147 (+80) en General › Ingresos del día (día 1 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-01T21:48:24.921911+00:00"
+  },
+  {
+    "id": 6171,
+    "resumen": "florencia cambió de 20 a 41 (+21) en Farmacia › Ingresos del día (día 1 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-01T21:48:36.416201+00:00"
+  },
+  {
+    "id": 6172,
+    "resumen": "florencia cambió de 103 a 126 (+23) en Prestadores › Ingresos del día (día 1 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-01T21:48:52.788873+00:00"
+  },
+  {
+    "id": 6173,
+    "resumen": "florencia cambió de 5 a 15 (+10) en Reintegros › Ingresos del día (día 1 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-01T21:49:04.63296+00:00"
+  },
+  {
+    "id": 6174,
+    "resumen": "florencia cambió de 77 a 117 (+40) en Internaciones › Ingresos del día (día 1 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-01T21:49:17.143043+00:00"
+  },
+  {
+    "id": 6175,
+    "resumen": "florencia cambió de 34 a 46 (+12) en Ambulatorio › Ingresos del día (día 1 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-01T21:49:26.745373+00:00"
+  },
+  {
+    "id": 6176,
+    "resumen": "florencia cambió de 1 a 5 (+4) en Auditoría de Farmacia › Ingresos del día (día 1 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-01T21:49:36.559921+00:00"
+  },
+  {
+    "id": 6177,
+    "resumen": "florencia cargó 2 en Programas Especiales › Ingresos del día (día 1 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-01T21:49:47.508819+00:00"
+  },
+  {
+    "id": 6178,
+    "resumen": "florencia cambió de 147 a 148 (+1) en General › Ingresos del día (día 1 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-01T21:53:48.327922+00:00"
+  },
+  {
+    "id": 6179,
+    "resumen": "florencia cambió de 49 a 57 (+8) para Redigonda, Macarena en Carga de Solicitudes (día 1 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-01T22:03:28.41848+00:00"
+  },
+  {
+    "id": 6180,
+    "resumen": "florencia cambió de 22 a 27 (+5) para Perez, Melina en Mails Gestionados (día 1 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-01T22:05:19.260521+00:00"
+  },
+  {
+    "id": 6181,
+    "resumen": "florencia cambió de 17 a 21 (+4) para Unno, Catalina en Mails Gestionados (día 1 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-01T22:06:05.68833+00:00"
+  },
+  {
+    "id": 6182,
+    "resumen": "florencia cargó 1 para Pierini, Clementina en Redes Respondidos (día 1 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-01T22:08:07.362827+00:00"
+  },
+  {
+    "id": 6183,
+    "resumen": "Maira cambió de 117 a 126 (+9) en Internaciones › Ingresos del día (día 1 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-02T10:02:48.320098+00:00"
+  },
+  {
+    "id": 6184,
+    "resumen": "Maira cambió de 2 a 5 (+3) en Programas Especiales › Ingresos del día (día 1 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-02T10:04:56.5281+00:00"
+  },
+  {
+    "id": 6185,
+    "resumen": "Maira cambió de 46 a 47 (+1) en Ambulatorio › Ingresos del día (día 1 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-02T10:05:15.118763+00:00"
+  },
+  {
+    "id": 6186,
+    "resumen": "Maira cambió de 41 a 52 (+11) en Farmacia › Ingresos del día (día 1 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-02T10:07:01.794619+00:00"
+  },
+  {
+    "id": 6187,
+    "resumen": "Maira cambió de 148 a 168 (+20) en General › Ingresos del día (día 1 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-02T10:07:27.450864+00:00"
+  },
+  {
+    "id": 6188,
+    "resumen": "Maira cargó 47 en General › Derivaciones del día (día 1 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-02T10:08:36.472986+00:00"
+  },
+  {
+    "id": 6189,
+    "resumen": "Maira cargó 458 en Prestadores › Derivaciones del día (día 1 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-02T10:11:26.362034+00:00"
+  },
+  {
+    "id": 6190,
+    "resumen": "Maira cargó 10 en Reintegros › Derivaciones del día (día 1 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-02T10:12:09.511492+00:00"
+  },
+  {
+    "id": 6191,
+    "resumen": "Maira cambió de 126 a 130 (+4) en Prestadores › Ingresos del día (día 1 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-02T10:34:16.786259+00:00"
+  },
+  {
+    "id": 6192,
+    "resumen": "Maira cambió de 130 a 135 (+5) en Prestadores › Ingresos del día (día 1 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-02T11:53:07.148883+00:00"
+  },
+  {
+    "id": 6193,
+    "resumen": "Maira cambió de 135 a 141 (+6) en Prestadores › Ingresos del día (día 1 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-02T12:19:01.585565+00:00"
+  },
+  {
+    "id": 6194,
+    "resumen": "Martin Paravan cargó 610 en Whatsapp › General (día 1 de Diciembre)",
+    "updated_by": "Martin Paravan",
+    "created_at": "2026-12-02T12:42:52.721008+00:00"
+  },
+  {
+    "id": 6195,
+    "resumen": "Martin Paravan cargó 305 en Whatsapp › Autorizaciones (día 1 de Diciembre)",
+    "updated_by": "Martin Paravan",
+    "created_at": "2026-12-02T12:43:54.852433+00:00"
+  },
+  {
+    "id": 6196,
+    "resumen": "Martin Paravan cargó 17 para Regazzoni, Bruno en Atención WhatsApp (día 1 de Diciembre)",
+    "updated_by": "Martin Paravan",
+    "created_at": "2026-12-02T12:45:25.423243+00:00"
+  },
+  {
+    "id": 6197,
+    "resumen": "Martin Paravan cargó 42 para Romagnoli, Brisa en Atención WhatsApp (día 1 de Diciembre)",
+    "updated_by": "Martin Paravan",
+    "created_at": "2026-12-02T12:45:33.975799+00:00"
+  },
+  {
+    "id": 6198,
+    "resumen": "Martin Paravan cargó 31 para Prieto, Bruno Rene en Atención WhatsApp (día 1 de Diciembre)",
+    "updated_by": "Martin Paravan",
+    "created_at": "2026-12-02T12:45:41.122431+00:00"
+  },
+  {
+    "id": 6199,
+    "resumen": "Martin Paravan cargó 38 para Aguilar, Cecilia en Atención WhatsApp (día 1 de Diciembre)",
+    "updated_by": "Martin Paravan",
+    "created_at": "2026-12-02T12:45:48.408733+00:00"
+  },
+  {
+    "id": 6200,
+    "resumen": "Martin Paravan cargó 43 para Ayala, Carolina en Atención WhatsApp (día 1 de Diciembre)",
+    "updated_by": "Martin Paravan",
+    "created_at": "2026-12-02T12:45:55.492158+00:00"
+  },
+  {
+    "id": 6201,
+    "resumen": "Martin Paravan cargó 12 para Capaldi, Camila en Atención WhatsApp (día 1 de Diciembre)",
+    "updated_by": "Martin Paravan",
+    "created_at": "2026-12-02T12:46:14.021133+00:00"
+  },
+  {
+    "id": 6202,
+    "resumen": "Martin Paravan cargó 50 para Pierini, Clementina en Atención WhatsApp (día 1 de Diciembre)",
+    "updated_by": "Martin Paravan",
+    "created_at": "2026-12-02T12:46:24.747635+00:00"
+  },
+  {
+    "id": 6203,
+    "resumen": "Martin Paravan cargó 55 para Dayer, Federico en Atención WhatsApp (día 1 de Diciembre)",
+    "updated_by": "Martin Paravan",
+    "created_at": "2026-12-02T12:46:33.281294+00:00"
+  },
+  {
+    "id": 6204,
+    "resumen": "Martin Paravan cargó 43 para Jaure, Florencia en Atención WhatsApp (día 1 de Diciembre)",
+    "updated_by": "Martin Paravan",
+    "created_at": "2026-12-02T12:46:44.655413+00:00"
+  },
+  {
+    "id": 6205,
+    "resumen": "Martin Paravan cargó 19 para Giudice, Franco en Atención WhatsApp (día 1 de Diciembre)",
+    "updated_by": "Martin Paravan",
+    "created_at": "2026-12-02T12:46:52.925494+00:00"
+  },
+  {
+    "id": 6206,
+    "resumen": "Martin Paravan cargó 57 para Ravelo, Facundo en Atención WhatsApp (día 1 de Diciembre)",
+    "updated_by": "Martin Paravan",
+    "created_at": "2026-12-02T12:47:02.4285+00:00"
+  },
+  {
+    "id": 6207,
+    "resumen": "Martin Paravan cargó 16 para Mazzolari, Fiorella en Atención WhatsApp (día 1 de Diciembre)",
+    "updated_by": "Martin Paravan",
+    "created_at": "2026-12-02T12:47:11.141481+00:00"
+  },
+  {
+    "id": 6208,
+    "resumen": "Martin Paravan cargó 47 para Schmidt, Flavia en Atención WhatsApp (día 1 de Diciembre)",
+    "updated_by": "Martin Paravan",
+    "created_at": "2026-12-02T12:47:30.059739+00:00"
+  },
+  {
+    "id": 6209,
+    "resumen": "Martin Paravan cargó 26 para Armua, Gonzalo en Atención WhatsApp (día 1 de Diciembre)",
+    "updated_by": "Martin Paravan",
+    "created_at": "2026-12-02T12:47:40.477881+00:00"
+  },
+  {
+    "id": 6210,
+    "resumen": "Martin Paravan cargó 39 para Sovrano, Gerónimo en Atención WhatsApp (día 1 de Diciembre)",
+    "updated_by": "Martin Paravan",
+    "created_at": "2026-12-02T12:48:02.767644+00:00"
+  },
+  {
+    "id": 6211,
+    "resumen": "Martin Paravan cargó 24 para Montero, Iara en Atención WhatsApp (día 1 de Diciembre)",
+    "updated_by": "Martin Paravan",
+    "created_at": "2026-12-02T12:48:09.199654+00:00"
+  },
+  {
+    "id": 6212,
+    "resumen": "Martin Paravan cargó 40 para Viñas, Julieta Sofia en Atención WhatsApp (día 1 de Diciembre)",
+    "updated_by": "Martin Paravan",
+    "created_at": "2026-12-02T12:48:26.200774+00:00"
+  },
+  {
+    "id": 6213,
+    "resumen": "Martin Paravan cargó 28 para Muga, Florencia en Atención WhatsApp (día 1 de Diciembre)",
+    "updated_by": "Martin Paravan",
+    "created_at": "2026-12-02T12:48:35.065917+00:00"
+  },
+  {
+    "id": 6214,
+    "resumen": "Martin Paravan cargó 50 para Fazzino, Melisa en Atención WhatsApp (día 1 de Diciembre)",
+    "updated_by": "Martin Paravan",
+    "created_at": "2026-12-02T12:48:46.530776+00:00"
+  },
+  {
+    "id": 6215,
+    "resumen": "Martin Paravan cargó 28 para Scattolini, Melisa en Atención WhatsApp (día 1 de Diciembre)",
+    "updated_by": "Martin Paravan",
+    "created_at": "2026-12-02T12:48:57.0101+00:00"
+  },
+  {
+    "id": 6216,
+    "resumen": "Martin Paravan cargó 2 para Carpenzano, Micaela en Atención WhatsApp (día 1 de Diciembre)",
+    "updated_by": "Martin Paravan",
+    "created_at": "2026-12-02T12:49:04.851172+00:00"
+  },
+  {
+    "id": 6217,
+    "resumen": "Martin Paravan cargó 31 para Galvez, Maria en Atención WhatsApp (día 1 de Diciembre)",
+    "updated_by": "Martin Paravan",
+    "created_at": "2026-12-02T12:49:13.849219+00:00"
+  },
+  {
+    "id": 6218,
+    "resumen": "Martin Paravan cargó 47 para Jovellano, Nicolas en Atención WhatsApp (día 1 de Diciembre)",
+    "updated_by": "Martin Paravan",
+    "created_at": "2026-12-02T12:49:24.379065+00:00"
+  },
+  {
+    "id": 6219,
+    "resumen": "Martin Paravan cargó 43 para Martinez, Nahuel en Atención WhatsApp (día 1 de Diciembre)",
+    "updated_by": "Martin Paravan",
+    "created_at": "2026-12-02T12:49:35.82027+00:00"
+  },
+  {
+    "id": 6220,
+    "resumen": "Martin Paravan cargó 53 para Carpensano, Paula en Atención WhatsApp (día 1 de Diciembre)",
+    "updated_by": "Martin Paravan",
+    "created_at": "2026-12-02T12:49:42.092909+00:00"
+  },
+  {
+    "id": 6221,
+    "resumen": "Martin Paravan cargó 21 para Ludueña, Rocio del Valle en Atención WhatsApp (día 1 de Diciembre)",
+    "updated_by": "Martin Paravan",
+    "created_at": "2026-12-02T12:50:19.85858+00:00"
+  },
+  {
+    "id": 6222,
+    "resumen": "Martin Paravan cargó 1 para Macaudiere, Rocio en Atención WhatsApp (día 1 de Diciembre)",
+    "updated_by": "Martin Paravan",
+    "created_at": "2026-12-02T12:50:29.318713+00:00"
+  },
+  {
+    "id": 6223,
+    "resumen": "Martin Paravan cargó 19 para Antonini, Tatiana en Atención WhatsApp (día 1 de Diciembre)",
+    "updated_by": "Martin Paravan",
+    "created_at": "2026-12-02T12:50:35.85689+00:00"
+  },
+  {
+    "id": 6224,
+    "resumen": "Martin Paravan cargó 15 para Barroso, Valeria en Atención WhatsApp (día 1 de Diciembre)",
+    "updated_by": "Martin Paravan",
+    "created_at": "2026-12-02T12:50:43.577828+00:00"
+  },
+  {
+    "id": 6225,
+    "resumen": "Martin Paravan cargó 8 para Rodriguez, Valentina en Atención WhatsApp (día 1 de Diciembre)",
+    "updated_by": "Martin Paravan",
+    "created_at": "2026-12-02T12:50:52.526378+00:00"
+  },
+  {
+    "id": 6226,
+    "resumen": "Martin Paravan cargó 23 para Rubiolo, Valentina en Atención WhatsApp (día 1 de Diciembre)",
+    "updated_by": "Martin Paravan",
+    "created_at": "2026-12-02T12:51:03.908587+00:00"
+  },
+  {
+    "id": 6227,
+    "resumen": "Martin Paravan cargó 13 para Clausen, Valeria en Atención WhatsApp (día 1 de Diciembre)",
+    "updated_by": "Martin Paravan",
+    "created_at": "2026-12-02T12:51:10.80988+00:00"
+  },
+  {
+    "id": 6228,
+    "resumen": "Maira cargó 3 para Rubiolo, Valentina en Soporte Eventual (día 2 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-02T12:56:06.496472+00:00"
+  },
+  {
+    "id": 6229,
+    "resumen": "Maira cargó 3 para Ravelo, Facundo en Soporte Eventual (día 2 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-02T12:57:44.4155+00:00"
+  },
+  {
+    "id": 6230,
+    "resumen": "Maira cargó 4 para Antonini, Tatiana en Equipo de Apoyo (día 1 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-02T12:59:38.25109+00:00"
+  },
+  {
+    "id": 6231,
+    "resumen": "Maira cambió de 15 a 66 (+51) en Reintegros › Ingresos del día (día 1 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-02T13:11:37.647398+00:00"
+  },
+  {
+    "id": 6232,
+    "resumen": "Maira cambió de 141 a 151 (+10) en Prestadores › Ingresos del día (día 1 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-02T13:51:54.197806+00:00"
+  },
+  {
+    "id": 6233,
+    "resumen": "Maira cambió de 151 a 161 (+10) en Prestadores › Ingresos del día (día 1 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-02T14:37:18.622368+00:00"
+  },
+  {
+    "id": 6234,
+    "resumen": "Maira cambió de 161 a 176 (+15) en Prestadores › Ingresos del día (día 1 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-02T14:41:35.65942+00:00"
   }
 ]

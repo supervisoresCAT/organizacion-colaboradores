@@ -144043,11 +144043,21 @@
     "year": 2026,
     "month": 11,
     "categoria": "apoyo",
+    "auxiliar": "Antonini, Tatiana",
+    "day": 1,
+    "valor": 4,
+    "updated_by": "Maira",
+    "updated_at": "2026-12-02T12:59:38.035193+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "apoyo",
     "auxiliar": "Faccioli, Sofia",
     "day": 1,
-    "valor": 23,
+    "valor": 32,
     "updated_by": "florencia",
-    "updated_at": "2026-12-01T19:27:27.824226+00:00"
+    "updated_at": "2026-12-01T21:23:47.676664+00:00"
   },
   {
     "year": 2026,
@@ -144073,11 +144083,41 @@
     "year": 2026,
     "month": 11,
     "categoria": "brigadas",
+    "auxiliar": "Carello, Belen",
+    "day": 1,
+    "valor": 1,
+    "updated_by": "florencia",
+    "updated_at": "2026-12-01T21:26:19.395453+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "brigadas",
     "auxiliar": "Cosimano, Ivana",
     "day": 1,
     "valor": 9,
     "updated_by": "Maira",
     "updated_at": "2026-12-01T17:42:35.562711+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "brigadas",
+    "auxiliar": "Eguiazu, Agustina",
+    "day": 1,
+    "valor": 12,
+    "updated_by": "florencia",
+    "updated_at": "2026-12-01T20:59:30.561867+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "brigadas",
+    "auxiliar": "Fernandez, Juan Pablo",
+    "day": 1,
+    "valor": 5,
+    "updated_by": "florencia",
+    "updated_at": "2026-12-01T21:34:34.16333+00:00"
   },
   {
     "year": 2026,
@@ -144093,11 +144133,31 @@
     "year": 2026,
     "month": 11,
     "categoria": "brigadas",
+    "auxiliar": "Ravelo, Facundo",
+    "day": 2,
+    "valor": 3,
+    "updated_by": "Maira",
+    "updated_at": "2026-12-02T12:57:44.180191+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "brigadas",
     "auxiliar": "Romero, Priscila",
     "day": 1,
     "valor": 4,
     "updated_by": "florencia",
     "updated_at": "2026-12-01T19:33:52.967135+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "brigadas",
+    "auxiliar": "Rubiolo, Valentina",
+    "day": 2,
+    "valor": 3,
+    "updated_by": "Maira",
+    "updated_at": "2026-12-02T12:56:06.215235+00:00"
   },
   {
     "year": 2026,
@@ -144125,9 +144185,9 @@
     "categoria": "carga",
     "auxiliar": "Murolo, Jonatan",
     "day": 1,
-    "valor": 36,
-    "updated_by": "Florencia",
-    "updated_at": "2026-12-01T18:24:28.891145+00:00"
+    "valor": 38,
+    "updated_by": "florencia",
+    "updated_at": "2026-12-01T21:17:33.076339+00:00"
   },
   {
     "year": 2026,
@@ -144135,9 +144195,9 @@
     "categoria": "carga",
     "auxiliar": "Redigonda, Macarena",
     "day": 1,
-    "valor": 13,
-    "updated_by": "Maira",
-    "updated_at": "2026-12-01T16:55:57.134632+00:00"
+    "valor": 57,
+    "updated_by": "florencia",
+    "updated_at": "2026-12-01T22:03:28.192995+00:00"
   },
   {
     "year": 2026,
@@ -144155,9 +144215,9 @@
     "categoria": "linea7075",
     "auxiliar": "Alvado, Gisela",
     "day": 1,
-    "valor": 9,
-    "updated_by": "Maira",
-    "updated_at": "2026-12-01T17:39:26.08516+00:00"
+    "valor": 21,
+    "updated_by": "florencia",
+    "updated_at": "2026-12-01T20:56:08.116953+00:00"
   },
   {
     "year": 2026,
@@ -144175,9 +144235,9 @@
     "categoria": "linea7075",
     "auxiliar": "Menotti, Aranda Giuliana",
     "day": 1,
-    "valor": 6,
-    "updated_by": "Maira",
-    "updated_at": "2026-12-01T17:10:21.336893+00:00"
+    "valor": 15,
+    "updated_by": "florencia",
+    "updated_at": "2026-12-01T21:22:53.939538+00:00"
   },
   {
     "year": 2026,
@@ -144205,9 +144265,9 @@
     "categoria": "linea7075",
     "auxiliar": "Zappacosta, Antonela",
     "day": 1,
-    "valor": 20,
-    "updated_by": "Maira",
-    "updated_at": "2026-12-01T17:28:15.100025+00:00"
+    "valor": 27,
+    "updated_by": "florencia",
+    "updated_at": "2026-12-01T20:52:39.05626+00:00"
   },
   {
     "year": 2026,
@@ -144235,9 +144295,9 @@
     "categoria": "mails",
     "auxiliar": "Machado, Natalia",
     "day": 1,
-    "valor": 11,
-    "updated_by": "Maira",
-    "updated_at": "2026-12-01T17:52:58.339223+00:00"
+    "valor": 31,
+    "updated_by": "florencia",
+    "updated_at": "2026-12-01T21:36:36.568983+00:00"
   },
   {
     "year": 2026,
@@ -144255,9 +144315,9 @@
     "categoria": "mails",
     "auxiliar": "Perez, Melina",
     "day": 1,
-    "valor": 10,
-    "updated_by": "Maira",
-    "updated_at": "2026-12-01T17:07:04.045223+00:00"
+    "valor": 27,
+    "updated_by": "florencia",
+    "updated_at": "2026-12-01T22:05:19.024691+00:00"
   },
   {
     "year": 2026,
@@ -144283,11 +144343,31 @@
     "year": 2026,
     "month": 11,
     "categoria": "mails",
+    "auxiliar": "Unno, Catalina",
+    "day": 1,
+    "valor": 21,
+    "updated_by": "florencia",
+    "updated_at": "2026-12-01T22:06:05.487655+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "mails",
     "auxiliar": "Venturino, Milagros",
     "day": 1,
     "valor": 43,
     "updated_by": "Maira",
     "updated_at": "2026-12-01T17:49:44.297986+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "redes",
+    "auxiliar": "Pierini, Clementina",
+    "day": 1,
+    "valor": 1,
+    "updated_by": "florencia",
+    "updated_at": "2026-12-01T22:08:07.13723+00:00"
   },
   {
     "year": 2026,
@@ -144303,10 +144383,320 @@
     "year": 2026,
     "month": 11,
     "categoria": "whatsapp",
+    "auxiliar": "Aguilar, Cecilia",
+    "day": 1,
+    "valor": 38,
+    "updated_by": "Martin Paravan",
+    "updated_at": "2026-12-02T12:45:48.215921+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
+    "auxiliar": "Antonini, Tatiana",
+    "day": 1,
+    "valor": 19,
+    "updated_by": "Martin Paravan",
+    "updated_at": "2026-12-02T12:50:35.615375+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
+    "auxiliar": "Armua, Gonzalo",
+    "day": 1,
+    "valor": 26,
+    "updated_by": "Martin Paravan",
+    "updated_at": "2026-12-02T12:47:40.289374+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
+    "auxiliar": "Ayala, Carolina",
+    "day": 1,
+    "valor": 43,
+    "updated_by": "Martin Paravan",
+    "updated_at": "2026-12-02T12:45:55.298999+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
+    "auxiliar": "Barroso, Valeria",
+    "day": 1,
+    "valor": 15,
+    "updated_by": "Martin Paravan",
+    "updated_at": "2026-12-02T12:50:43.387362+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
+    "auxiliar": "Capaldi, Camila",
+    "day": 1,
+    "valor": 12,
+    "updated_by": "Martin Paravan",
+    "updated_at": "2026-12-02T12:46:13.830393+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
+    "auxiliar": "Carpensano, Paula",
+    "day": 1,
+    "valor": 53,
+    "updated_by": "Martin Paravan",
+    "updated_at": "2026-12-02T12:49:41.882368+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
+    "auxiliar": "Carpenzano, Micaela",
+    "day": 1,
+    "valor": 2,
+    "updated_by": "Martin Paravan",
+    "updated_at": "2026-12-02T12:49:04.657936+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
+    "auxiliar": "Clausen, Valeria",
+    "day": 1,
+    "valor": 13,
+    "updated_by": "Martin Paravan",
+    "updated_at": "2026-12-02T12:51:10.621102+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
+    "auxiliar": "Dayer, Federico",
+    "day": 1,
+    "valor": 55,
+    "updated_by": "Martin Paravan",
+    "updated_at": "2026-12-02T12:46:33.041738+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
+    "auxiliar": "Fazzino, Melisa",
+    "day": 1,
+    "valor": 50,
+    "updated_by": "Martin Paravan",
+    "updated_at": "2026-12-02T12:48:46.345298+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
+    "auxiliar": "Galvez, Maria",
+    "day": 1,
+    "valor": 31,
+    "updated_by": "Martin Paravan",
+    "updated_at": "2026-12-02T12:49:13.656052+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
+    "auxiliar": "Giudice, Franco",
+    "day": 1,
+    "valor": 19,
+    "updated_by": "Martin Paravan",
+    "updated_at": "2026-12-02T12:46:52.740156+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
+    "auxiliar": "Jaure, Florencia",
+    "day": 1,
+    "valor": 43,
+    "updated_by": "Martin Paravan",
+    "updated_at": "2026-12-02T12:46:44.466645+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
+    "auxiliar": "Jovellano, Nicolas",
+    "day": 1,
+    "valor": 47,
+    "updated_by": "Martin Paravan",
+    "updated_at": "2026-12-02T12:49:24.1775+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
+    "auxiliar": "Ludueña, Rocio del Valle",
+    "day": 1,
+    "valor": 21,
+    "updated_by": "Martin Paravan",
+    "updated_at": "2026-12-02T12:50:19.639656+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
     "auxiliar": "Macaudiere, Rocio",
     "day": 1,
-    "valor": 0,
-    "updated_by": "Maira",
-    "updated_at": "2026-12-01T16:28:15.080058+00:00"
+    "valor": 1,
+    "updated_by": "Martin Paravan",
+    "updated_at": "2026-12-02T12:50:29.094168+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
+    "auxiliar": "Martinez, Nahuel",
+    "day": 1,
+    "valor": 43,
+    "updated_by": "Martin Paravan",
+    "updated_at": "2026-12-02T12:49:35.636092+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
+    "auxiliar": "Mazzolari, Fiorella",
+    "day": 1,
+    "valor": 16,
+    "updated_by": "Martin Paravan",
+    "updated_at": "2026-12-02T12:47:10.954312+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
+    "auxiliar": "Montero, Iara",
+    "day": 1,
+    "valor": 24,
+    "updated_by": "Martin Paravan",
+    "updated_at": "2026-12-02T12:48:09.012697+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
+    "auxiliar": "Muga, Florencia",
+    "day": 1,
+    "valor": 28,
+    "updated_by": "Martin Paravan",
+    "updated_at": "2026-12-02T12:48:34.87129+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
+    "auxiliar": "Pierini, Clementina",
+    "day": 1,
+    "valor": 50,
+    "updated_by": "Martin Paravan",
+    "updated_at": "2026-12-02T12:46:24.565031+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
+    "auxiliar": "Prieto, Bruno Rene",
+    "day": 1,
+    "valor": 31,
+    "updated_by": "Martin Paravan",
+    "updated_at": "2026-12-02T12:45:40.937878+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
+    "auxiliar": "Ravelo, Facundo",
+    "day": 1,
+    "valor": 57,
+    "updated_by": "Martin Paravan",
+    "updated_at": "2026-12-02T12:47:02.233853+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
+    "auxiliar": "Regazzoni, Bruno",
+    "day": 1,
+    "valor": 17,
+    "updated_by": "Martin Paravan",
+    "updated_at": "2026-12-02T12:45:25.204959+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
+    "auxiliar": "Rodriguez, Valentina",
+    "day": 1,
+    "valor": 8,
+    "updated_by": "Martin Paravan",
+    "updated_at": "2026-12-02T12:50:52.337449+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
+    "auxiliar": "Romagnoli, Brisa",
+    "day": 1,
+    "valor": 42,
+    "updated_by": "Martin Paravan",
+    "updated_at": "2026-12-02T12:45:33.78421+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
+    "auxiliar": "Rubiolo, Valentina",
+    "day": 1,
+    "valor": 23,
+    "updated_by": "Martin Paravan",
+    "updated_at": "2026-12-02T12:51:03.687986+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
+    "auxiliar": "Scattolini, Melisa",
+    "day": 1,
+    "valor": 28,
+    "updated_by": "Martin Paravan",
+    "updated_at": "2026-12-02T12:48:56.820507+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
+    "auxiliar": "Schmidt, Flavia",
+    "day": 1,
+    "valor": 47,
+    "updated_by": "Martin Paravan",
+    "updated_at": "2026-12-02T12:47:29.873961+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
+    "auxiliar": "Sovrano, Gerónimo",
+    "day": 1,
+    "valor": 39,
+    "updated_by": "Martin Paravan",
+    "updated_at": "2026-12-02T12:48:02.5636+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "categoria": "whatsapp",
+    "auxiliar": "Viñas, Julieta Sofia",
+    "day": 1,
+    "valor": 40,
+    "updated_by": "Martin Paravan",
+    "updated_at": "2026-12-02T12:48:26.014784+00:00"
   }
 ]
