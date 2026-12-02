@@ -317,13 +317,48 @@ tr.fila-destacada td.td-cell input{font-size:13px!important;font-weight:800!impo
 tr.fila-destacada td.td-rowtotal{background:#00cd94!important;}
 tr.fila-destacada td.td-rowtotal input{font-size:15px!important;font-weight:900!important;color:#fff!important;}
 </style>
+
+<style>
+/* ── MODO LITE (Optimizado para Home Office / VPN) ── */
+body.lite-mode, body.lite-mode * {
+  animation: none !important;
+  transition: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  box-shadow: none !important;
+}
+body.lite-mode {
+  background: #e9edf5 !important;
+}
+body.lite-mode .hdr,
+body.lite-mode .hero,
+body.lite-mode .portada-overlay {
+  background: #1a2340 !important;
+}
+body.lite-mode .card,
+body.lite-mode .kpi-card,
+body.lite-mode .sup-box,
+body.lite-mode .hist-box,
+body.lite-mode .bd-box,
+body.lite-mode .cmdk-box {
+  background: #ffffff !important;
+  border: 1px solid #cbd5e1 !important;
+}
+body.lite-mode #btn-lite {
+  background: #eaf9f3 !important;
+  color: #00966d !important;
+  border-color: #00cd94 !important;
+}
+</style>
 </head>
 <body>
 
 
 <div class="portada-overlay" id="portada-overlay">
   <div class="portada-card">
-    <div class="portada-logo">JS</div>
+    <div style="display:flex;justify-content:center;align-items:center;margin:0 auto 16px;">
+      <img src="https://jerarquicos.com/wp-content/uploads/2024/01/jerarquicos-logo.svg" alt="Jerárquicos Salud" style="height:44px;max-width:220px;width:auto;object-fit:contain;filter:brightness(0) invert(1) drop-shadow(0 2px 8px rgba(0,0,0,0.3));">
+    </div>
     <h1>Estadísticas de Emails</h1>
     <p class="portada-sub">Organización Colaboradores · Jerárquicos Salud</p>
 
@@ -351,6 +386,11 @@ tr.fila-destacada td.td-rowtotal input{font-size:15px!important;font-weight:900!
     </div>
 
     <button class="portada-entrar" onclick="entrarALaPlanilla()">Entrar a la planilla →</button>
+    <div style="margin-top:12px;">
+      <button type="button" onclick="toggleLiteMode()" style="background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);color:#fff;font-size:11.5px;font-weight:700;padding:7px 14px;border-radius:20px;cursor:pointer;font-family:inherit;">
+        ⚡ <span id="portada-lite-txt">Activar Modo Lite (Home Office / VPN)</span>
+      </button>
+    </div>
 
     <div class="portada-tips">
       <span>🔎 <kbd>Ctrl</kbd>+<kbd>K</kbd> para buscar a alguien al toque</span>
@@ -365,7 +405,7 @@ tr.fila-destacada td.td-rowtotal input{font-size:15px!important;font-weight:900!
   <div class="hdr-brand">
     <a href="index.html" title="Volver a Colaboradores">
       <div style="display:flex;align-items:center;gap:10px;">
-        <div class="hdr-logo">JS</div>
+        <img src="https://jerarquicos.com/wp-content/uploads/2024/01/jerarquicos-logo.svg" alt="Jerárquicos Salud" style="height:28px;max-width:140px;width:auto;object-fit:contain;filter:brightness(0) invert(1);flex-shrink:0;">
         <div>
           <div class="hdr-title">Estadísticas de Emails</div>
           <div class="hdr-sub">Organización Colaboradores</div>
@@ -412,6 +452,7 @@ tr.fila-destacada td.td-rowtotal input{font-size:15px!important;font-weight:900!
       <button class="btn btn-ghost" onclick="exportarRespaldo()" title="Descarga un archivo JSON con TODOS los datos, para guardarlo por las dudas">⬇️ Respaldo</button>
       <button class="btn btn-ghost" id="btn-restaurar" onclick="abrirRestaurarRespaldo()" title="Restaurar desde un archivo de respaldo" style="display:none;">⬆️ Restaurar</button>
       <input type="file" id="restore-file-input" accept="application/json" style="display:none;" onchange="procesarArchivoRestaurar(event)">
+      <button class="btn btn-ghost" id="btn-lite" onclick="toggleLiteMode()" title="Desactiva animaciones y desenfoques para mayor velocidad">⚡ <span id="lite-lbl">Modo Lite</span></button>
       <button class="btn btn-primary" onclick="saveNow()">💾 Guardar</button>
     </div>
   </div>
@@ -2567,5 +2608,29 @@ arrancar();
     <p class="sup-err" id="celda-meta" style="color:var(--muted);"></p>
   </div>
 </div>
+
+<script>
+function toggleLiteMode() {
+  document.body.classList.toggle('lite-mode');
+  const isLite = document.body.classList.contains('lite-mode');
+  localStorage.setItem('js_lite_mode', isLite ? '1' : '0');
+  const lbl = document.getElementById('lite-lbl');
+  if (lbl) lbl.textContent = isLite ? 'Modo Lite (Activo)' : 'Modo Lite';
+  const plTxt = document.getElementById('portada-lite-txt');
+  if (plTxt) plTxt.textContent = isLite ? '✓ Modo Lite activado' : 'Activar Modo Lite (Home Office / VPN)';
+  if (typeof mostrarTostaDeshacer === 'function') {
+    mostrarTostaDeshacer(isLite ? '⚡ Modo Lite activado: efectos visuales desactivados para mayor fluidez' : '✨ Modo estándar activado');
+  }
+}
+document.addEventListener('DOMContentLoaded', () => {
+  if (localStorage.getItem('js_lite_mode') === '1') {
+    document.body.classList.add('lite-mode');
+    const lbl = document.getElementById('lite-lbl');
+    if (lbl) lbl.textContent = 'Modo Lite (Activo)';
+    const plTxt = document.getElementById('portada-lite-txt');
+    if (plTxt) plTxt.textContent = '✓ Modo Lite activado';
+  }
+});
+</script>
 </body>
 </html>
