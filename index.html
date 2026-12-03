@@ -319,7 +319,7 @@ tr.fila-destacada td.td-rowtotal input{font-size:15px!important;font-weight:900!
 </style>
 
 <style>
-/* ── MODO LITE (Optimizado para Home Office / VPN) ── */
+/* ── MODO LITE (Optimizado para Home Office) ── */
 body.lite-mode, body.lite-mode * {
   animation: none !important;
   transition: none !important;
@@ -388,7 +388,7 @@ body.lite-mode #btn-lite {
     <button class="portada-entrar" onclick="entrarALaPlanilla()">Entrar a la planilla →</button>
     <div style="margin-top:12px;">
       <button type="button" onclick="toggleLiteMode()" style="background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);color:#fff;font-size:11.5px;font-weight:700;padding:7px 14px;border-radius:20px;cursor:pointer;font-family:inherit;">
-        ⚡ <span id="portada-lite-txt">Activar Modo Lite (Home Office / VPN)</span>
+        ⚡ <span id="portada-lite-txt">Activar Modo Lite (Home Office)</span>
       </button>
     </div>
 
@@ -2617,7 +2617,7 @@ function toggleLiteMode() {
   const lbl = document.getElementById('lite-lbl');
   if (lbl) lbl.textContent = isLite ? 'Modo Lite (Activo)' : 'Modo Lite';
   const plTxt = document.getElementById('portada-lite-txt');
-  if (plTxt) plTxt.textContent = isLite ? '✓ Modo Lite activado' : 'Activar Modo Lite (Home Office / VPN)';
+  if (plTxt) plTxt.textContent = isLite ? '✓ Modo Lite activado' : 'Activar Modo Lite (Home Office)';
   if (typeof mostrarTostaDeshacer === 'function') {
     mostrarTostaDeshacer(isLite ? '⚡ Modo Lite activado: efectos visuales desactivados para mayor fluidez' : '✨ Modo estándar activado');
   }
