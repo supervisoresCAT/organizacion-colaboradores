@@ -10,11 +10,12 @@
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <style>
 :root {
-  --impulsa:#5b9bd5; --impulsa-lt:#eaf4fb; --impulsa-md:#47799f;
-  --white:#fff; --bg:#e9edf5; --border:#dbe1eb;
+  --impulsa:#4b3b8f; --impulsa-lt:#f1effa; --impulsa-md:#3a2e6e;
+  --js-teal:#19877a; --js-blue:#2d5d8c; --js-amber:#c98a36; --js-cyan:#38e0c8; --js-navy:#13182e;
+  --white:#fff; --bg:#eef0f7; --border:#d8dceb;
   --text:#1e293b; --muted:#64748b; --card:#fff;
   --danger:#e74c3c;
-  --shadow:0 2px 10px rgba(30,41,59,.09);
+  --shadow:0 2px 10px rgba(26,35,64,.09);
 }
 *{box-sizing:border-box;margin:0;padding:0;}
 body{font-family:'Inter','Segoe UI',sans-serif;color:var(--text);background:
@@ -316,6 +317,113 @@ td.td-name,thead th.th-name{box-shadow:3px 0 6px rgba(0,0,0,.10)!important;borde
 tr.fila-destacada td.td-cell input{font-size:13px!important;font-weight:800!important;}
 tr.fila-destacada td.td-rowtotal{background:#00cd94!important;}
 tr.fila-destacada td.td-rowtotal input{font-size:15px!important;font-weight:900!important;color:#fff!important;}
+
+/* ── Fondo Mesh Gradient animado (4 colores planes JS: teal, violeta, azul y ámbar) ── */
+@keyframes jsMeshMove {
+  0% {
+    background-position: 0% 15%, 100% 10%, 15% 100%, 85% 90%, 50% 50%;
+    background-size: 135% 135%, 135% 135%, 120% 120%, 140% 140%, 100% 100%;
+  }
+  33% {
+    background-position: 65% 25%, 25% 20%, 35% 85%, 20% 60%, 50% 50%;
+    background-size: 150% 150%, 145% 145%, 130% 130%, 130% 130%, 100% 100%;
+  }
+  66% {
+    background-position: 95% 20%, 10% 35%, 10% 95%, 75% 75%, 50% 50%;
+    background-size: 140% 140%, 155% 155%, 135% 135%, 145% 145%, 100% 100%;
+  }
+  100% {
+    background-position: 0% 15%, 100% 10%, 15% 100%, 85% 90%, 50% 50%;
+    background-size: 135% 135%, 135% 135%, 120% 120%, 140% 140%, 100% 100%;
+  }
+}
+
+.portada-overlay,
+.hdr,
+.hero {
+  background-color: #1c2846 !important;
+  background-image:
+    radial-gradient(circle at 18% 22%, rgba(25, 148, 134, 0.92) 0%, rgba(25, 148, 134, 0) 52%),
+    radial-gradient(circle at 84% 24%, rgba(92, 68, 168, 0.92) 0%, rgba(92, 68, 168, 0) 54%),
+    radial-gradient(circle at 14% 92%, rgba(196, 134, 58, 0.68) 0%, rgba(196, 134, 58, 0) 46%),
+    radial-gradient(circle at 75% 85%, rgba(36, 86, 138, 0.88) 0%, rgba(36, 86, 138, 0) 58%),
+    linear-gradient(135deg, #1b3854 0%, #2b3263 50%, #1a2440 100%) !important;
+  background-repeat: no-repeat !important;
+  animation: jsMeshMove 12s ease-in-out infinite !important;
+}
+
+/* ── Botón con borde animado tipo Snake (idéntico al video) ── */
+@keyframes snakeSpin {
+  0%   { transform: translate(-50%, -50%) rotate(0deg); }
+  100% { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+.portada-entrar {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px;
+  border: none;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.14);
+  overflow: hidden;
+  cursor: pointer;
+  box-shadow: 0 10px 28px rgba(10, 15, 35, .42);
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+
+.portada-entrar::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 240%;
+  height: 650%;
+  background: conic-gradient(
+    from 0deg,
+    transparent 0deg,
+    transparent 235deg,
+    rgba(56, 224, 200, 0.5) 280deg,
+    #ffffff 330deg,
+    rgba(130, 105, 220, 0.6) 355deg,
+    transparent 360deg
+  );
+  animation: snakeSpin 2.8s linear infinite;
+  z-index: 0;
+}
+
+.portada-entrar span {
+  position: relative;
+  z-index: 1;
+  display: block;
+  background: #10162d;
+  color: #fff;
+  padding: 12px 34px;
+  border-radius: 999px;
+  font-size: 13.5px;
+  font-weight: 800;
+  letter-spacing: .2px;
+  transition: background .2s ease;
+}
+
+.portada-entrar:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 32px rgba(25, 148, 134, .35);
+}
+
+.portada-entrar:hover span {
+  background: #161f3d;
+}
+
+/* ── Respetar Modo Lite ── */
+body.lite-mode .portada-entrar::before {
+  display: none !important;
+}
+body.lite-mode .portada-entrar {
+  background: #1a2340 !important;
+  border: 1.5px solid #19877a !important;
+}
 </style>
 
 <style>
@@ -385,7 +493,7 @@ body.lite-mode #btn-lite {
       <input type="text" id="portada-nombre" placeholder="Escribí tu nombre..." onkeydown="if(event.key==='Enter') entrarALaPlanilla()">
     </div>
 
-    <button class="portada-entrar" onclick="entrarALaPlanilla()">Entrar a la planilla →</button>
+    <button class="portada-entrar" onclick="entrarALaPlanilla()"><span>Entrar a la planilla →</span></button>
     <div style="margin-top:12px;">
       <button type="button" onclick="toggleLiteMode()" style="background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);color:#fff;font-size:11.5px;font-weight:700;padding:7px 14px;border-radius:20px;cursor:pointer;font-family:inherit;">
         ⚡ <span id="portada-lite-txt">Activar Modo Lite (Home Office)</span>
