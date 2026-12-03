@@ -37516,5 +37516,515 @@
     "resumen": "florencia cambió de 25 a 30 (+5) para Machado, Natalia en Mails Gestionados (día 2 de Diciembre)",
     "updated_by": "florencia",
     "created_at": "2026-12-02T22:12:31.103997+00:00"
+  },
+  {
+    "id": 6325,
+    "resumen": "Maira cambió de 83 a 92 (+9) en Internaciones › Ingresos del día (día 2 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-03T10:07:52.180056+00:00"
+  },
+  {
+    "id": 6326,
+    "resumen": "Maira cambió de 115 a 166 (+51) en General › Ingresos del día (día 2 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-03T10:22:13.876732+00:00"
+  },
+  {
+    "id": 6327,
+    "resumen": "Maira cargó 20 en General › Derivaciones del día (día 2 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-03T10:22:39.640613+00:00"
+  },
+  {
+    "id": 6328,
+    "resumen": "Maira cambió de 44 a 56 (+12) en Farmacia › Ingresos del día (día 2 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-03T10:23:33.327205+00:00"
+  },
+  {
+    "id": 6329,
+    "resumen": "Maira cargó 1 en Farmacia › Derivaciones del día (día 1 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-03T10:24:08.761238+00:00"
+  },
+  {
+    "id": 6330,
+    "resumen": "Maira cargó 3 en Farmacia › Derivaciones del día (día 2 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-03T10:24:13.007651+00:00"
+  },
+  {
+    "id": 6331,
+    "resumen": "Maira cambió de 25 a 34 (+9) en Reintegros › Ingresos del día (día 2 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-03T10:24:45.07858+00:00"
+  },
+  {
+    "id": 6332,
+    "resumen": "Maira cargó 489 en Prestadores › Derivaciones del día (día 2 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-03T10:26:18.095625+00:00"
+  },
+  {
+    "id": 6333,
+    "resumen": "Maira cambió de 32 a 33 (+1) para Pascuale, Paula en Mails Gestionados (día 2 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-03T10:46:49.788842+00:00"
+  },
+  {
+    "id": 6334,
+    "resumen": "Maira cambió de 34 a 60 (+26) en Reintegros › Ingresos del día (día 2 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-03T11:47:41.518432+00:00"
+  },
+  {
+    "id": 6335,
+    "resumen": "Maira cambió de 229 a 276 (+47) en Prestadores › Ingresos del día (día 1 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-03T11:54:09.120925+00:00"
+  },
+  {
+    "id": 6336,
+    "resumen": "victoria cargó 530 en Whatsapp › General (día 2 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-03T12:06:12.975023+00:00"
+  },
+  {
+    "id": 6337,
+    "resumen": "victoria cargó 258 en Whatsapp › Autorizaciones (día 2 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-03T12:06:17.783875+00:00"
+  },
+  {
+    "id": 6338,
+    "resumen": "victoria cargó 33 para Schneider, Astrid en Atención WhatsApp (día 2 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-03T12:06:43.11999+00:00"
+  },
+  {
+    "id": 6339,
+    "resumen": "victoria cargó 7 para Zini, Ayelen en Atención WhatsApp (día 1 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-03T12:06:51.787035+00:00"
+  },
+  {
+    "id": 6340,
+    "resumen": "victoria borró 7 para Zini, Ayelen en Atención WhatsApp (día 1 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-03T12:07:02.344302+00:00"
+  },
+  {
+    "id": 6341,
+    "resumen": "victoria cargó 7 para Zini, Ayelen en Atención WhatsApp (día 2 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-03T12:07:06.641917+00:00"
+  },
+  {
+    "id": 6342,
+    "resumen": "victoria cargó 38 para Romagnoli, Brisa en Atención WhatsApp (día 2 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-03T12:07:45.848654+00:00"
+  },
+  {
+    "id": 6343,
+    "resumen": "victoria cargó 27 para Prieto, Bruno Rene en Atención WhatsApp (día 2 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-03T12:07:59.115578+00:00"
+  },
+  {
+    "id": 6344,
+    "resumen": "victoria cargó 38 para Aguilar, Cecilia en Atención WhatsApp (día 2 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-03T12:08:09.04651+00:00"
+  },
+  {
+    "id": 6345,
+    "resumen": "victoria cargó 37 para Ayala, Carolina en Atención WhatsApp (día 2 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-03T12:08:15.115673+00:00"
+  },
+  {
+    "id": 6346,
+    "resumen": "victoria cargó 37 para Capaldi, Camila en Atención WhatsApp (día 2 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-03T12:08:26.645362+00:00"
+  },
+  {
+    "id": 6347,
+    "resumen": "victoria cargó 20 para Pierini, Clementina en Atención WhatsApp (día 2 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-03T12:08:35.312697+00:00"
+  },
+  {
+    "id": 6348,
+    "resumen": "victoria cargó 48 para Dayer, Federico en Atención WhatsApp (día 2 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-03T12:08:43.983779+00:00"
+  },
+  {
+    "id": 6349,
+    "resumen": "victoria cargó 2 para Barduca, Flavia en Atención WhatsApp (día 2 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-03T12:08:51.415851+00:00"
+  },
+  {
+    "id": 6350,
+    "resumen": "victoria cargó 35 para Jaure, Florencia en Atención WhatsApp (día 2 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-03T12:09:08.622227+00:00"
+  },
+  {
+    "id": 6351,
+    "resumen": "victoria cargó 37 para Mazzolari, Fiorella en Atención WhatsApp (día 2 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-03T12:09:14.937306+00:00"
+  },
+  {
+    "id": 6352,
+    "resumen": "victoria cargó 53 para Schdmit, Flavia en Atención WhatsApp (día 2 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-03T12:09:24.226587+00:00"
+  },
+  {
+    "id": 6353,
+    "resumen": "victoria cargó 16 para Barroso, Valeria en Atención WhatsApp (día 2 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-03T12:09:34.873369+00:00"
+  },
+  {
+    "id": 6354,
+    "resumen": "victoria cargó 29 para Clausen, Valeria en Atención WhatsApp (día 2 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-03T12:10:37.645358+00:00"
+  },
+  {
+    "id": 6355,
+    "resumen": "victoria cargó 19 para Armua, Gonzalo en Atención WhatsApp (día 2 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-03T12:10:49.023245+00:00"
+  },
+  {
+    "id": 6356,
+    "resumen": "victoria cargó 44 para Sovrano, Gerónimo en Atención WhatsApp (día 2 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-03T12:11:02.753922+00:00"
+  },
+  {
+    "id": 6357,
+    "resumen": "victoria cargó 22 para Montero, Iara en Atención WhatsApp (día 2 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-03T12:11:12.499345+00:00"
+  },
+  {
+    "id": 6358,
+    "resumen": "victoria cargó 35 para Viñas, Julieta Sofia en Atención WhatsApp (día 2 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-03T12:11:23.581321+00:00"
+  },
+  {
+    "id": 6359,
+    "resumen": "victoria cargó 32 para Muga, Florencia en Atención WhatsApp (día 2 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-03T12:11:35.802425+00:00"
+  },
+  {
+    "id": 6360,
+    "resumen": "victoria cargó 45 para Fazzino, Melisa en Atención WhatsApp (día 2 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-03T12:11:47.926593+00:00"
+  },
+  {
+    "id": 6361,
+    "resumen": "victoria cargó 4 para Scattolini, Melisa en Atención WhatsApp (día 2 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-03T12:11:57.678358+00:00"
+  },
+  {
+    "id": 6362,
+    "resumen": "victoria cargó 2 para Carpenzano, Micaela en Atención WhatsApp (día 2 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-03T12:12:07.415392+00:00"
+  },
+  {
+    "id": 6363,
+    "resumen": "victoria cargó 30 para Jovellano, Nicolas en Atención WhatsApp (día 2 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-03T12:12:19.033883+00:00"
+  },
+  {
+    "id": 6364,
+    "resumen": "victoria cargó 50 para Martinez, Nahuel en Atención WhatsApp (día 2 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-03T12:12:28.151609+00:00"
+  },
+  {
+    "id": 6365,
+    "resumen": "victoria cargó 42 para Carpensano, Paula en Atención WhatsApp (día 2 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-03T12:12:48.53708+00:00"
+  },
+  {
+    "id": 6366,
+    "resumen": "victoria cargó 1 para Macaudiere, Rocio en Atención WhatsApp (día 2 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-03T12:13:02.895355+00:00"
+  },
+  {
+    "id": 6367,
+    "resumen": "victoria cargó 24 para Rodriguez, Valentina en Atención WhatsApp (día 2 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-03T12:13:16.694804+00:00"
+  },
+  {
+    "id": 6368,
+    "resumen": "victoria cargó 35 para Benitez, Sebastian en Atención WhatsApp (día 2 de Diciembre)",
+    "updated_by": "victoria",
+    "created_at": "2026-12-03T12:13:25.604952+00:00"
+  },
+  {
+    "id": 6369,
+    "resumen": "Maira cambió de 59 a 60 (+1) en Prestadores › Ingresos del día (día 2 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-03T13:32:36.912745+00:00"
+  },
+  {
+    "id": 6370,
+    "resumen": "Maira cambió de 2 a 5 (+3) en Programas Especiales › Ingresos del día (día 2 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-03T13:50:19.785496+00:00"
+  },
+  {
+    "id": 6371,
+    "resumen": "florencia cargó 9 para Pascuale, Paula en Mails Gestionados (día 3 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-03T15:22:37.180439+00:00"
+  },
+  {
+    "id": 6372,
+    "resumen": "florencia cargó 16 para Gonzalez, Ma. De los Angeles en Mails Gestionados (día 3 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-03T15:24:53.741433+00:00"
+  },
+  {
+    "id": 6373,
+    "resumen": "Maira cambió de 4 a 40 (+36) para Menotti, Aranda Giuliana en Línea 7075 (día 2 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-03T15:25:30.977767+00:00"
+  },
+  {
+    "id": 6374,
+    "resumen": "florencia cargó 10 para Perri, German en Línea 7075 (día 3 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-03T15:30:04.829263+00:00"
+  },
+  {
+    "id": 6375,
+    "resumen": "Maira cargó 3 en Ambulatorio › Ingresos del día (día 3 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-03T16:59:12.183391+00:00"
+  },
+  {
+    "id": 6376,
+    "resumen": "Maira cargó 35 en Internaciones › Ingresos del día (día 3 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-03T16:59:30.902807+00:00"
+  },
+  {
+    "id": 6377,
+    "resumen": "Maira cargó 12 en Farmacia › Ingresos del día (día 3 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-03T16:59:44.556833+00:00"
+  },
+  {
+    "id": 6378,
+    "resumen": "Maira cargó 9 en Reintegros › Ingresos del día (día 3 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-03T16:59:57.039934+00:00"
+  },
+  {
+    "id": 6379,
+    "resumen": "Maira cargó 20 en General › Ingresos del día (día 3 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-03T17:00:13.717237+00:00"
+  },
+  {
+    "id": 6380,
+    "resumen": "Maira cargó 4 en Reintegros › Derivaciones del día (día 2 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-03T17:01:07.178648+00:00"
+  },
+  {
+    "id": 6381,
+    "resumen": "florencia cargó 19 para Redigonda, Macarena en Carga de Solicitudes (día 3 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-03T17:39:33.352334+00:00"
+  },
+  {
+    "id": 6382,
+    "resumen": "florencia cargó 8 para Cosimano, Ivana en Soporte Eventual (día 3 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-03T17:44:29.170135+00:00"
+  },
+  {
+    "id": 6383,
+    "resumen": "florencia cargó 10 para Romero, Priscila en Soporte Eventual (día 3 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-03T17:46:10.017935+00:00"
+  },
+  {
+    "id": 6384,
+    "resumen": "florencia cargó 9 para Carello, Belen en Soporte Eventual (día 3 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-03T17:46:47.103716+00:00"
+  },
+  {
+    "id": 6385,
+    "resumen": "florencia cargó 10 para Unno, Catalina en Mails Gestionados (día 3 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-03T17:48:15.572208+00:00"
+  },
+  {
+    "id": 6386,
+    "resumen": "Mateo Ocanto cambió de 20 a 30 (+10) en General › Ingresos del día (día 3 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-03T17:49:38.804863+00:00"
+  },
+  {
+    "id": 6387,
+    "resumen": "Mateo Ocanto cambió de 12 a 18 (+6) en Farmacia › Ingresos del día (día 3 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-03T17:49:46.739293+00:00"
+  },
+  {
+    "id": 6388,
+    "resumen": "Mateo Ocanto cambió de 60 a 85 (+25) en Prestadores › Ingresos del día (día 2 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-03T17:50:07.195732+00:00"
+  },
+  {
+    "id": 6389,
+    "resumen": "Mateo Ocanto cambió de 9 a 10 (+1) en Reintegros › Ingresos del día (día 3 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-03T17:50:17.163233+00:00"
+  },
+  {
+    "id": 6390,
+    "resumen": "Mateo Ocanto cambió de 2 a 4 (+2) en Auditoría de Farmacia › Ingresos del día (día 2 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-03T17:50:26.893917+00:00"
+  },
+  {
+    "id": 6391,
+    "resumen": "Mateo Ocanto deshizo un cambio: volvió a 2 (estaba en 4) en Auditoría de Farmacia › Ingresos del día (día 2 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-03T17:50:30.005069+00:00"
+  },
+  {
+    "id": 6392,
+    "resumen": "Mateo Ocanto cambió de 32 a 34 (+2) en Ambulatorio › Ingresos del día (día 2 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-03T17:50:36.168207+00:00"
+  },
+  {
+    "id": 6393,
+    "resumen": "Mateo Ocanto cambió de 3 a 23 (+20) en Ambulatorio › Ingresos del día (día 3 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-03T17:50:47.564717+00:00"
+  },
+  {
+    "id": 6394,
+    "resumen": "Mateo Ocanto cambió de 35 a 86 (+51) en Internaciones › Ingresos del día (día 3 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-03T17:51:29.076481+00:00"
+  },
+  {
+    "id": 6395,
+    "resumen": "Mateo Ocanto cargó 6 en Auditoría de Farmacia › Ingresos del día (día 3 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-03T17:51:33.455822+00:00"
+  },
+  {
+    "id": 6396,
+    "resumen": "Mateo Ocanto cargó 1 para Prieto, Bruno Rene en Carga de Solicitudes (día 3 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-03T17:51:56.062616+00:00"
+  },
+  {
+    "id": 6397,
+    "resumen": "Mateo Ocanto cargó 79 para Laperchia, Solana en Carga de Solicitudes (día 3 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-03T17:52:03.085095+00:00"
+  },
+  {
+    "id": 6398,
+    "resumen": "Mateo Ocanto cargó 1 para Regazzoni, Bruno en Equipo de Apoyo (día 2 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-03T17:52:15.883151+00:00"
+  },
+  {
+    "id": 6399,
+    "resumen": "florencia cargó 11 para Machado, Natalia en Mails Gestionados (día 3 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-03T17:52:18.959291+00:00"
+  },
+  {
+    "id": 6400,
+    "resumen": "Mateo Ocanto cambió de 8 a 12 (+4) para Cosimano, Ivana en Soporte Eventual (día 3 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-03T17:52:22.937285+00:00"
+  },
+  {
+    "id": 6401,
+    "resumen": "Mateo Ocanto cargó 41 para Venturino, Milagros en Mails Gestionados (día 3 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-03T17:52:31.078865+00:00"
+  },
+  {
+    "id": 6402,
+    "resumen": "Mateo Ocanto cargó 18 para Menotti, Aranda Giuliana en Línea 7075 (día 3 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-03T17:52:39.872056+00:00"
+  },
+  {
+    "id": 6403,
+    "resumen": "florencia cargó 10 para Rodriguez, Florencia en Mails Gestionados (día 3 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-03T17:52:54.22932+00:00"
+  },
+  {
+    "id": 6404,
+    "resumen": "Mateo Ocanto cargó 2 para Venturino, Milagros en Redes Respondidos (día 3 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-03T17:56:03.056649+00:00"
+  },
+  {
+    "id": 6405,
+    "resumen": "florencia cargó 25 para Murolo, Jonatan en Mails Gestionados (día 3 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-03T18:19:19.665053+00:00"
+  },
+  {
+    "id": 6406,
+    "resumen": "florencia cambió de 19 a 26 (+7) para Redigonda, Macarena en Carga de Solicitudes (día 3 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-03T18:35:50.452488+00:00"
+  },
+  {
+    "id": 6407,
+    "resumen": "florencia cambió de 9 a 12 (+3) para Pascuale, Paula en Mails Gestionados (día 3 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-03T18:40:19.355837+00:00"
+  },
+  {
+    "id": 6408,
+    "resumen": "florencia cargó 24 para Pierini, Clementina en Carga de Solicitudes (día 3 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-03T19:17:10.60444+00:00"
+  },
+  {
+    "id": 6409,
+    "resumen": "florencia cargó 24 para Culcuy, Yenit en Línea 7075 (día 3 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-03T19:40:18.56624+00:00"
   }
 ]
