@@ -57433,9 +57433,18 @@
     "month": 11,
     "row_key": "farmacia_ing",
     "day": 1,
-    "valor": 52,
-    "updated_by": "Maira",
-    "updated_at": "2026-12-02T10:07:01.570694+00:00"
+    "valor": 53,
+    "updated_by": "florencia",
+    "updated_at": "2026-12-02T21:40:51.739155+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "row_key": "farmacia_ing",
+    "day": 2,
+    "valor": 44,
+    "updated_by": "florencia",
+    "updated_at": "2026-12-02T21:39:35.226126+00:00"
   },
   {
     "year": 2026,
@@ -57458,6 +57467,15 @@
   {
     "year": 2026,
     "month": 11,
+    "row_key": "general_ing",
+    "day": 2,
+    "valor": 115,
+    "updated_by": "florencia",
+    "updated_at": "2026-12-02T21:39:16.709166+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
     "row_key": "prestadores_der",
     "day": 1,
     "valor": 458,
@@ -57469,9 +57487,18 @@
     "month": 11,
     "row_key": "prestadores_ing",
     "day": 1,
-    "valor": 176,
-    "updated_by": "Maira",
-    "updated_at": "2026-12-02T14:41:35.400898+00:00"
+    "valor": 229,
+    "updated_by": "florencia",
+    "updated_at": "2026-12-02T21:41:08.715459+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "row_key": "prestadores_ing",
+    "day": 2,
+    "valor": 59,
+    "updated_by": "florencia",
+    "updated_at": "2026-12-02T22:03:46.107856+00:00"
   },
   {
     "year": 2026,
@@ -57494,6 +57521,15 @@
   {
     "year": 2026,
     "month": 11,
+    "row_key": "reintegros_ing",
+    "day": 2,
+    "valor": 25,
+    "updated_by": "florencia",
+    "updated_at": "2026-12-02T21:39:46.03439+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
     "row_key": "wa_ambulatorio_ing",
     "day": 1,
     "valor": 47,
@@ -57503,11 +57539,29 @@
   {
     "year": 2026,
     "month": 11,
+    "row_key": "wa_ambulatorio_ing",
+    "day": 2,
+    "valor": 32,
+    "updated_by": "florencia",
+    "updated_at": "2026-12-02T21:40:19.680621+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
     "row_key": "wa_auditoria_farmacia_ing",
     "day": 1,
     "valor": 5,
     "updated_by": "florencia",
     "updated_at": "2026-12-01T21:49:36.367232+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "row_key": "wa_auditoria_farmacia_ing",
+    "day": 2,
+    "valor": 2,
+    "updated_by": "florencia",
+    "updated_at": "2026-12-02T21:40:29.78361+00:00"
   },
   {
     "year": 2026,
@@ -57532,9 +57586,18 @@
     "month": 11,
     "row_key": "wa_internaciones_ing",
     "day": 1,
-    "valor": 126,
-    "updated_by": "Maira",
-    "updated_at": "2026-12-02T10:02:48.073962+00:00"
+    "valor": 127,
+    "updated_by": "florencia",
+    "updated_at": "2026-12-02T21:41:42.555108+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "row_key": "wa_internaciones_ing",
+    "day": 2,
+    "valor": 83,
+    "updated_by": "florencia",
+    "updated_at": "2026-12-02T21:40:06.48688+00:00"
   },
   {
     "year": 2026,
@@ -57544,5 +57607,14 @@
     "valor": 5,
     "updated_by": "Maira",
     "updated_at": "2026-12-02T10:04:56.305717+00:00"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "row_key": "wa_programas_especiales_ing",
+    "day": 2,
+    "valor": 2,
+    "updated_by": "Maira",
+    "updated_at": "2026-12-02T16:51:53.679279+00:00"
   }
 ]
