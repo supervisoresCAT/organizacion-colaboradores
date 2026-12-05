@@ -38302,5 +38302,599 @@
     "resumen": "florencia cambió de 12 a 14 (+2) para Faccioli, Sofia en Equipo de Apoyo (día 3 de Diciembre)",
     "updated_by": "florencia",
     "created_at": "2026-12-03T22:06:49.561411+00:00"
+  },
+  {
+    "id": 6456,
+    "resumen": "Maira cambió de 80 a 92 (+12) en Prestadores › Ingresos del día (día 3 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-04T13:47:40.497121+00:00"
+  },
+  {
+    "id": 6457,
+    "resumen": "Maira cambió de 92 a 101 (+9) en Prestadores › Ingresos del día (día 3 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-04T13:48:32.754572+00:00"
+  },
+  {
+    "id": 6458,
+    "resumen": "Maira cargó 32 en Prestadores › Ingresos del día (día 4 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-04T13:55:04.928084+00:00"
+  },
+  {
+    "id": 6459,
+    "resumen": "Maira cargó 13 en Internaciones › Ingresos del día (día 4 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-04T14:03:13.176245+00:00"
+  },
+  {
+    "id": 6460,
+    "resumen": "Maira cargó 12 en Ambulatorio › Ingresos del día (día 4 de Diciembre)",
+    "updated_by": "Maira",
+    "created_at": "2026-12-04T14:03:27.299928+00:00"
+  },
+  {
+    "id": 6461,
+    "resumen": "Mateo Ocanto cambió de 106 a 181 (+75) en General › Ingresos del día (día 3 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-04T15:34:52.51698+00:00"
+  },
+  {
+    "id": 6462,
+    "resumen": "Mateo Ocanto cambió de 28 a 39 (+11) en Farmacia › Ingresos del día (día 3 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-04T15:34:59.411412+00:00"
+  },
+  {
+    "id": 6463,
+    "resumen": "Mateo Ocanto cargó 15 en Farmacia › Ingresos del día (día 4 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-04T15:35:01.598961+00:00"
+  },
+  {
+    "id": 6464,
+    "resumen": "Mateo Ocanto cargó 18 en General › Derivaciones del día (día 3 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-04T15:35:09.65074+00:00"
+  },
+  {
+    "id": 6465,
+    "resumen": "Mateo Ocanto cargó 4 en Farmacia › Derivaciones del día (día 3 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-04T15:35:13.274363+00:00"
+  },
+  {
+    "id": 6466,
+    "resumen": "Mateo Ocanto cambió de 85 a 218 (+133) en Prestadores › Ingresos del día (día 2 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-04T15:35:44.71017+00:00"
+  },
+  {
+    "id": 6467,
+    "resumen": "Mateo Ocanto cambió de 101 a 112 (+11) en Prestadores › Ingresos del día (día 3 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-04T15:35:56.68528+00:00"
+  },
+  {
+    "id": 6468,
+    "resumen": "Mateo Ocanto cargó 779 en Prestadores › Derivaciones del día (día 3 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-04T15:36:02.1021+00:00"
+  },
+  {
+    "id": 6469,
+    "resumen": "Mateo Ocanto cambió de 10 a 55 (+45) en Reintegros › Ingresos del día (día 3 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-04T15:36:07.473547+00:00"
+  },
+  {
+    "id": 6470,
+    "resumen": "Mateo Ocanto cargó 3 en Reintegros › Derivaciones del día (día 3 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-04T15:36:09.634948+00:00"
+  },
+  {
+    "id": 6471,
+    "resumen": "Mateo Ocanto cambió de 34 a 35 (+1) en Ambulatorio › Ingresos del día (día 2 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-04T15:36:21.345144+00:00"
+  },
+  {
+    "id": 6472,
+    "resumen": "Mateo Ocanto cambió de 40 a 59 (+19) en Ambulatorio › Ingresos del día (día 3 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-04T15:36:33.877241+00:00"
+  },
+  {
+    "id": 6473,
+    "resumen": "Mateo Ocanto cambió de 12 a 34 (+22) en Ambulatorio › Ingresos del día (día 4 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-04T15:36:41.78845+00:00"
+  },
+  {
+    "id": 6474,
+    "resumen": "Mateo Ocanto cargó 3 en Auditoría de Farmacia › Ingresos del día (día 4 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-04T15:36:50.035309+00:00"
+  },
+  {
+    "id": 6475,
+    "resumen": "Mateo Ocanto cambió de 115 a 125 (+10) en Internaciones › Ingresos del día (día 3 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-04T15:36:57.131088+00:00"
+  },
+  {
+    "id": 6476,
+    "resumen": "Mateo Ocanto cambió de 13 a 58 (+45) en Internaciones › Ingresos del día (día 4 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-04T15:37:15.246298+00:00"
+  },
+  {
+    "id": 6477,
+    "resumen": "Mateo Ocanto cargó 15 para Redigonda, Macarena en Carga de Solicitudes (día 4 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-04T15:37:59.510594+00:00"
+  },
+  {
+    "id": 6478,
+    "resumen": "Mateo Ocanto cargó 6 para Cosimano, Ivana en Soporte Eventual (día 4 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-04T15:38:09.119598+00:00"
+  },
+  {
+    "id": 6479,
+    "resumen": "Mateo Ocanto cargó 9 para Capaldi, Camila en Soporte Eventual (día 4 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-04T15:38:20.441293+00:00"
+  },
+  {
+    "id": 6480,
+    "resumen": "Mateo Ocanto cargó 3 para Romero, Cristian en Soporte Eventual (día 4 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-04T15:38:32.236071+00:00"
+  },
+  {
+    "id": 6481,
+    "resumen": "Mateo Ocanto cargó 19 para Redigonda, Macarena en Mails Gestionados (día 4 de Diciembre)",
+    "updated_by": "Mateo Ocanto",
+    "created_at": "2026-12-04T15:38:40.021191+00:00"
+  },
+  {
+    "id": 6482,
+    "resumen": "florencia cargó 13 para Menotti, Aranda Giuliana en Línea 7075 (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T16:22:35.619152+00:00"
+  },
+  {
+    "id": 6483,
+    "resumen": "florencia cambió de 13 a 22 (+9) para Menotti, Aranda Giuliana en Línea 7075 (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T16:25:51.075927+00:00"
+  },
+  {
+    "id": 6484,
+    "resumen": "florencia cargó 71 para Laperchia, Solana en Carga de Solicitudes (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T16:34:27.427426+00:00"
+  },
+  {
+    "id": 6485,
+    "resumen": "florencia cargó 19 para Murolo, Jonatan en Mails Gestionados (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T16:40:33.123988+00:00"
+  },
+  {
+    "id": 6486,
+    "resumen": "florencia cargó 10 para Alvado, Gisela en Línea 7075 (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T16:42:51.437938+00:00"
+  },
+  {
+    "id": 6487,
+    "resumen": "florencia cargó 10 para Unno, Catalina en Carga de Solicitudes (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T16:44:39.519428+00:00"
+  },
+  {
+    "id": 6488,
+    "resumen": "florencia cargó 18 para Pierini, Clementina en Carga de Solicitudes (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T16:45:22.518506+00:00"
+  },
+  {
+    "id": 6489,
+    "resumen": "florencia cargó 21 para Pascuale, Paula en Mails Gestionados (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T16:46:15.075454+00:00"
+  },
+  {
+    "id": 6490,
+    "resumen": "florencia cambió de 22 a 26 (+4) para Menotti, Aranda Giuliana en Línea 7075 (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T16:49:08.537558+00:00"
+  },
+  {
+    "id": 6491,
+    "resumen": "florencia cargó 28 para Rodriguez, Florencia en Mails Gestionados (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T16:52:04.036851+00:00"
+  },
+  {
+    "id": 6492,
+    "resumen": "florencia cargó 36 para Culcuy, Yenit en Línea 7075 (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T16:54:19.394995+00:00"
+  },
+  {
+    "id": 6493,
+    "resumen": "florencia cambió de 71 a 77 (+6) para Laperchia, Solana en Carga de Solicitudes (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T17:04:26.179525+00:00"
+  },
+  {
+    "id": 6494,
+    "resumen": "florencia cambió de 18 a 23 (+5) para Pierini, Clementina en Carga de Solicitudes (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T17:07:36.438535+00:00"
+  },
+  {
+    "id": 6495,
+    "resumen": "florencia cargó 31 para Franco, Sybela Maria en Soporte Eventual (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T17:15:49.911897+00:00"
+  },
+  {
+    "id": 6496,
+    "resumen": "florencia cargó 21 para Venturino, Milagros en Mails Gestionados (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T17:19:06.688345+00:00"
+  },
+  {
+    "id": 6497,
+    "resumen": "florencia cargó 8 para Machado, Natalia en Mails Gestionados (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T17:45:03.208627+00:00"
+  },
+  {
+    "id": 6498,
+    "resumen": "florencia cambió de 23 a 26 (+3) para Pierini, Clementina en Carga de Solicitudes (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T17:57:57.948464+00:00"
+  },
+  {
+    "id": 6499,
+    "resumen": "florencia cargó 1 para Schneider, Astrid en Equipo de Apoyo (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T18:05:57.470313+00:00"
+  },
+  {
+    "id": 6500,
+    "resumen": "florencia cambió de 36 a 38 (+2) para Culcuy, Yenit en Línea 7075 (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T18:23:30.194187+00:00"
+  },
+  {
+    "id": 6501,
+    "resumen": "florencia cambió de 10 a 16 (+6) para Unno, Catalina en Carga de Solicitudes (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T18:26:29.203344+00:00"
+  },
+  {
+    "id": 6502,
+    "resumen": "florencia cambió de 26 a 35 (+9) para Pierini, Clementina en Carga de Solicitudes (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T18:43:42.687777+00:00"
+  },
+  {
+    "id": 6503,
+    "resumen": "florencia cargó 14 para Perez, Melina en Mails Gestionados (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T19:09:06.757109+00:00"
+  },
+  {
+    "id": 6504,
+    "resumen": "florencia cambió de 21 a 27 (+6) para Pascuale, Paula en Mails Gestionados (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T19:20:06.285989+00:00"
+  },
+  {
+    "id": 6505,
+    "resumen": "florencia cambió de 27 a 28 (+1) para Pascuale, Paula en Mails Gestionados (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T19:21:04.43031+00:00"
+  },
+  {
+    "id": 6506,
+    "resumen": "florencia cargó 1 para Unno, Catalina en Mails Gestionados (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T19:22:10.874673+00:00"
+  },
+  {
+    "id": 6507,
+    "resumen": "florencia cambió de 28 a 38 (+10) para Rodriguez, Florencia en Mails Gestionados (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T19:23:27.978221+00:00"
+  },
+  {
+    "id": 6508,
+    "resumen": "florencia cambió de 19 a 26 (+7) para Murolo, Jonatan en Mails Gestionados (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T19:25:38.542797+00:00"
+  },
+  {
+    "id": 6509,
+    "resumen": "florencia cargó 14 para Perri, German en Línea 7075 (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T19:28:51.358826+00:00"
+  },
+  {
+    "id": 6510,
+    "resumen": "florencia cargó 26 para Zappacosta, Antonela en Línea 7075 (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T19:30:41.742468+00:00"
+  },
+  {
+    "id": 6511,
+    "resumen": "florencia cambió de 14 a 15 (+1) para Perez, Melina en Mails Gestionados (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T19:38:47.734262+00:00"
+  },
+  {
+    "id": 6512,
+    "resumen": "florencia cambió de 10 a 18 (+8) para Alvado, Gisela en Línea 7075 (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T19:39:36.844208+00:00"
+  },
+  {
+    "id": 6513,
+    "resumen": "florencia cargó 2 para Carello, Belen en Soporte Eventual (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T19:46:13.073513+00:00"
+  },
+  {
+    "id": 6514,
+    "resumen": "florencia cambió de 31 a 33 (+2) para Franco, Sybela Maria en Soporte Eventual (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T19:47:33.06892+00:00"
+  },
+  {
+    "id": 6515,
+    "resumen": "florencia cargó 13 para Beltramo, Giuliana en Soporte Eventual (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T19:48:58.215437+00:00"
+  },
+  {
+    "id": 6516,
+    "resumen": "florencia cambió de 13 a 14 (+1) para Beltramo, Giuliana en Soporte Eventual (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T19:50:28.088048+00:00"
+  },
+  {
+    "id": 6517,
+    "resumen": "florencia cambió de 8 a 13 (+5) para Machado, Natalia en Mails Gestionados (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T19:52:10.72122+00:00"
+  },
+  {
+    "id": 6518,
+    "resumen": "florencia cargó 6 para Antonini, Tatiana en Soporte Eventual (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T19:56:17.28362+00:00"
+  },
+  {
+    "id": 6519,
+    "resumen": "florencia cargó 25 para Regazzoni, Bruno en Equipo de Apoyo (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T20:00:07.663514+00:00"
+  },
+  {
+    "id": 6520,
+    "resumen": "florencia cargó 1 para Ludueña, Rocio del Valle en Soporte Eventual (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T20:48:56.762247+00:00"
+  },
+  {
+    "id": 6521,
+    "resumen": "florencia cambió de 16 a 30 (+14) para Unno, Catalina en Carga de Solicitudes (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T20:53:05.659093+00:00"
+  },
+  {
+    "id": 6522,
+    "resumen": "florencia cargó 20 para Faccioli, Sofia en Equipo de Apoyo (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T20:55:03.283444+00:00"
+  },
+  {
+    "id": 6523,
+    "resumen": "florencia deshizo un cambio: volvió a 0 (estaba en 20) para Faccioli, Sofia en Equipo de Apoyo (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T20:57:07.572631+00:00"
+  },
+  {
+    "id": 6524,
+    "resumen": "florencia cargó 15 para Perez, Melina en Equipo de Apoyo (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T20:57:14.098009+00:00"
+  },
+  {
+    "id": 6525,
+    "resumen": "florencia cambió de 15 a 19 (+4) para Perez, Melina en Equipo de Apoyo (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T20:57:18.321362+00:00"
+  },
+  {
+    "id": 6526,
+    "resumen": "florencia cambió de 18 a 25 (+7) para Alvado, Gisela en Línea 7075 (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T21:02:15.800322+00:00"
+  },
+  {
+    "id": 6527,
+    "resumen": "florencia cambió de 1 a 4 (+3) para Schneider, Astrid en Equipo de Apoyo (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T21:05:39.501147+00:00"
+  },
+  {
+    "id": 6528,
+    "resumen": "florencia cambió de 14 a 15 (+1) para Beltramo, Giuliana en Soporte Eventual (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T21:06:39.31335+00:00"
+  },
+  {
+    "id": 6529,
+    "resumen": "florencia cambió de 13 a 17 (+4) para Machado, Natalia en Mails Gestionados (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T21:08:44.502268+00:00"
+  },
+  {
+    "id": 6530,
+    "resumen": "florencia cambió de 19 a 27 (+8) para Redigonda, Macarena en Mails Gestionados (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T21:17:34.02962+00:00"
+  },
+  {
+    "id": 6531,
+    "resumen": "florencia cambió de 59 a 60 (+1) en Ambulatorio › Ingresos del día (día 3 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T21:26:51.778077+00:00"
+  },
+  {
+    "id": 6532,
+    "resumen": "florencia cambió de 60 a 62 (+2) en Ambulatorio › Ingresos del día (día 3 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T21:27:06.240953+00:00"
+  },
+  {
+    "id": 6533,
+    "resumen": "florencia cambió de 8 a 9 (+1) en Programas Especiales › Ingresos del día (día 3 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T21:27:23.009303+00:00"
+  },
+  {
+    "id": 6534,
+    "resumen": "florencia cambió de 92 a 94 (+2) en Internaciones › Ingresos del día (día 2 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T21:27:46.612881+00:00"
+  },
+  {
+    "id": 6535,
+    "resumen": "florencia cambió de 5 a 6 (+1) en Programas Especiales › Ingresos del día (día 2 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T21:27:58.732792+00:00"
+  },
+  {
+    "id": 6536,
+    "resumen": "florencia cambió de 5 a 7 (+2) en Programas Especiales › Ingresos del día (día 1 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T21:28:18.990236+00:00"
+  },
+  {
+    "id": 6537,
+    "resumen": "florencia cambió de 218 a 223 (+5) en Prestadores › Ingresos del día (día 2 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T21:32:58.507649+00:00"
+  },
+  {
+    "id": 6538,
+    "resumen": "florencia cambió de 223 a 240 (+17) en Prestadores › Ingresos del día (día 2 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T21:33:08.903249+00:00"
+  },
+  {
+    "id": 6539,
+    "resumen": "florencia cargó 42 en General › Ingresos del día (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T21:34:36.538942+00:00"
+  },
+  {
+    "id": 6540,
+    "resumen": "florencia deshizo un cambio: volvió a 0 (estaba en 42) en General › Ingresos del día (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T21:34:44.371641+00:00"
+  },
+  {
+    "id": 6541,
+    "resumen": "florencia cargó 42 en General › Ingresos del día (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T21:34:49.517664+00:00"
+  },
+  {
+    "id": 6542,
+    "resumen": "florencia cambió de 15 a 40 (+25) en Farmacia › Ingresos del día (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T21:34:56.690684+00:00"
+  },
+  {
+    "id": 6543,
+    "resumen": "florencia cargó 4 en Reintegros › Ingresos del día (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T21:35:04.59873+00:00"
+  },
+  {
+    "id": 6544,
+    "resumen": "florencia cambió de 32 a 37 (+5) en Prestadores › Ingresos del día (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T21:35:13.240026+00:00"
+  },
+  {
+    "id": 6545,
+    "resumen": "florencia cambió de 58 a 101 (+43) en Internaciones › Ingresos del día (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T21:35:27.072416+00:00"
+  },
+  {
+    "id": 6546,
+    "resumen": "florencia cambió de 34 a 58 (+24) en Ambulatorio › Ingresos del día (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T21:35:38.393334+00:00"
+  },
+  {
+    "id": 6547,
+    "resumen": "florencia cambió de 3 a 6 (+3) en Auditoría de Farmacia › Ingresos del día (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T21:35:49.485613+00:00"
+  },
+  {
+    "id": 6548,
+    "resumen": "florencia cambió de 30 a 37 (+7) para Unno, Catalina en Carga de Solicitudes (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T21:48:10.279344+00:00"
+  },
+  {
+    "id": 6549,
+    "resumen": "florencia cambió de 35 a 66 (+31) para Pierini, Clementina en Carga de Solicitudes (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T21:50:01.478667+00:00"
+  },
+  {
+    "id": 6550,
+    "resumen": "florencia cargó 4 para Faccioli, Sofia en Equipo de Apoyo (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T21:52:34.131784+00:00"
+  },
+  {
+    "id": 6551,
+    "resumen": "florencia cambió de 27 a 30 (+3) para Redigonda, Macarena en Mails Gestionados (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T21:54:10.032924+00:00"
+  },
+  {
+    "id": 6552,
+    "resumen": "florencia cargó 6 para Venturino, Milagros en Redes Respondidos (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T21:56:40.538335+00:00"
+  },
+  {
+    "id": 6553,
+    "resumen": "florencia cargó 2 para Pierini, Clementina en Redes Respondidos (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T21:56:57.529041+00:00"
+  },
+  {
+    "id": 6554,
+    "resumen": "florencia cambió de 15 a 17 (+2) para Perez, Melina en Mails Gestionados (día 4 de Diciembre)",
+    "updated_by": "florencia",
+    "created_at": "2026-12-04T21:58:40.544641+00:00"
   }
 ]
